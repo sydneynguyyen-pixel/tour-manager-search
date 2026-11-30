@@ -1,21 +1,25 @@
 {
-  "timestamp": "2026-11-23T17:52:38.801Z",
-  "candidatesProcessed": 46,
-  "candidatesWithRelease": 11,
-  "candidatesScored": 9,
+  "timestamp": "2026-11-30T18:57:23.416Z",
+  "candidatesProcessed": 44,
+  "candidatesWithRelease": 12,
+  "candidatesScored": 11,
   "newLeadsAdded": [
     {
-      "artist": "Leven Kali",
-      "score": 93
+      "artist": "6lack",
+      "score": 89
     },
     {
-      "artist": "Sharc",
-      "score": 85
+      "artist": "Excision",
+      "score": 84
     },
     {
-      "artist": "KayCyy",
-      "score": 64
+      "artist": "Devon Again",
+      "score": 74
+    },
+    {
+      "artist": "can’t be blue (캔트비블루)",
+      "score": 69
     }
   ],
-  "totalLeadsNow": 87
+  "totalLeadsNow": 91
 }

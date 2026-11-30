@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T17:52:38.751Z",
+  "generatedAt": "2026-11-30T18:57:23.372Z",
   "genreTiers": {
     "tier1": {
       "multiplier": 1.15,
@@ -44,14 +44,14 @@
       ]
     }
   },
-  "totalLeads": 87,
+  "totalLeads": 91,
   "stats": {
     "avgScore": 73,
-    "medianScore": 69,
+    "medianScore": 70,
     "priorityBreakdown": {
-      "immediate": 14,
-      "high": 29,
-      "qualified": 44
+      "immediate": 15,
+      "high": 31,
+      "qualified": 45
     }
   },
   "leads": [
@@ -9599,6 +9599,1777 @@
     },
     {
       "rank": 10,
+      "artist": "6lack",
+      "firstSeen": "2026-11-30T18:57:23.372Z",
+      "spotifyId": null,
+      "deezerId": 10375188,
+      "mbid": "07832b42-8826-4ab1-acd3-c49a2f595ffe",
+      "listeners": null,
+      "lastfmListeners": 1069846,
+      "lastfmTags": [
+        "rnb",
+        "rap",
+        "soul",
+        "hip-hop",
+        "hip hop"
+      ],
+      "lastfmBio": "Ricardo Valdez Valentine Jr. (born June 24, 1992), known professionally as 6lack (stylized as 6LACK, pronounced \"black\"), is an American singer, rapper, and songwriter. He initially gained notable recognition following the release of his single, \"Prblms\", taken from his debut album, Free 6lack, which was released in November 2016.[5] He released his second album, East Atlanta Love Letter in September 2018, which peaked at number three on the Billboard 200 chart. Read more on Last.fm",
+      "audiodbBio": null,
+      "discogsVerified": true,
+      "releaseDate": "2026-11-27",
+      "releaseName": "Vault 6",
+      "genre": "hip hop",
+      "genreTier": 2,
+      "imageUrl": "https://cdn-images.dzcdn.net/images/artist/99efcda22e449394f3362defa4aeb4bb/1000x1000-000000-80-0-0.jpg",
+      "recentReleases": [
+        {
+          "name": "Vault 6",
+          "imageUrl": "https://cdn-images.dzcdn.net/images/cover/08797588225f112667eb687736973ff7/1000x1000-000000-80-0-0.jpg",
+          "releaseDate": "2026-11-27",
+          "releaseType": "ep"
+        },
+        {
+          "name": "WWYG (Where Would You Go)",
+          "imageUrl": "https://cdn-images.dzcdn.net/images/cover/08797588225f112667eb687736973ff7/1000x1000-000000-80-0-0.jpg",
+          "releaseDate": "2026-11-24",
+          "releaseType": "single"
+        }
+      ],
+      "fullOriginalReleaseCount": 2,
+      "selfRemixReleaseCount": 0,
+      "otherRemixReleaseCount": 0,
+      "releaseQualityScore": 1,
+      "finalScore": 89,
+      "priority": "immediate",
+      "baseScore": 89,
+      "genreMultiplier": 1,
+      "scoring": {
+        "touring": 25,
+        "listeners": 25,
+        "accessibility": 8,
+        "likelihood": 25,
+        "growth": 6,
+        "ticketmasterBonus": 0,
+        "jambaseBonus": 0,
+        "baseScore": 89,
+        "genreMultiplier": 1,
+        "finalScore": 89,
+        "comebackGapMonths": 14.027595269382392
+      },
+      "tourCount": 3,
+      "avgVenueSize": 1200,
+      "topVenues": [
+        {
+          "name": "Irving Plaza",
+          "capacity": 1200,
+          "city": "New York",
+          "country": "United States"
+        }
+      ],
+      "tourHistory": [
+        {
+          "date": "2026-11-27",
+          "venueName": "Heaven",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-11-22",
+          "venueName": "Irving Plaza",
+          "city": "New York",
+          "country": "United States",
+          "venueCapacity": 1200
+        },
+        {
+          "date": "2026-06-18",
+          "venueName": "Centennial Olympic Park",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": null
+        }
+      ],
+      "fullTourHistory": [
+        {
+          "date": "2026-11-27",
+          "venueName": "Heaven",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-11-22",
+          "venueName": "Irving Plaza",
+          "city": "New York",
+          "country": "United States",
+          "venueCapacity": 1200
+        },
+        {
+          "date": "2026-06-18",
+          "venueName": "Centennial Olympic Park",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-04-17",
+          "venueName": "Temple Nightclub",
+          "city": "Denver",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-28",
+          "venueName": "Barclays Center",
+          "city": "Brooklyn",
+          "country": "United States",
+          "venueCapacity": 17732
+        },
+        {
+          "date": "2024-06-27",
+          "venueName": "Roxian Theatre",
+          "city": "McKees Rocks",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-25",
+          "venueName": "Scotiabank Arena",
+          "city": "Toronto",
+          "country": "Canada",
+          "venueCapacity": 19800
+        },
+        {
+          "date": "2024-06-23",
+          "venueName": "United Center",
+          "city": "Chicago",
+          "country": "United States",
+          "venueCapacity": 20917
+        },
+        {
+          "date": "2024-06-22",
+          "venueName": "Val Air Ballroom",
+          "city": "West Des Moines",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-21",
+          "venueName": "Xcel Energy Center",
+          "city": "St. Paul",
+          "country": "United States",
+          "venueCapacity": 18064
+        },
+        {
+          "date": "2024-06-19",
+          "venueName": "Bogart's",
+          "city": "Cincinnati",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-18",
+          "venueName": "American Airlines Center",
+          "city": "Dallas",
+          "country": "United States",
+          "venueCapacity": 19200
+        },
+        {
+          "date": "2024-06-15",
+          "venueName": "Ball Arena",
+          "city": "Denver",
+          "country": "United States",
+          "venueCapacity": 19520
+        },
+        {
+          "date": "2024-06-11",
+          "venueName": "The Aztec Theatre",
+          "city": "San Antonio",
+          "country": "United States",
+          "venueCapacity": 1477
+        },
+        {
+          "date": "2024-06-09",
+          "venueName": "Revel Entertainment Center",
+          "city": "Albuquerque",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-08",
+          "venueName": "Footprint Center",
+          "city": "Phoenix",
+          "country": "United States",
+          "venueCapacity": 17071
+        },
+        {
+          "date": "2024-06-06",
+          "venueName": "Kia Forum",
+          "city": "Inglewood",
+          "country": "United States",
+          "venueCapacity": 17500
+        },
+        {
+          "date": "2024-06-04",
+          "venueName": "House of Blues",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-02",
+          "venueName": "Oakland Arena",
+          "city": "Oakland",
+          "country": "United States",
+          "venueCapacity": 19596
+        },
+        {
+          "date": "2024-05-31",
+          "venueName": "Climate Pledge Arena",
+          "city": "Seattle",
+          "country": "United States",
+          "venueCapacity": 18300
+        },
+        {
+          "date": "2024-05-18",
+          "venueName": "The Republik",
+          "city": "Honolulu",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-05-01",
+          "venueName": "Metro City Concert Club",
+          "city": "Perth",
+          "country": "Australia",
+          "venueCapacity": 2000
+        },
+        {
+          "date": "2024-04-30",
+          "venueName": "Festival Hall",
+          "city": "Melbourne",
+          "country": "Australia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-04-27",
+          "venueName": "Fortitude Music Hall",
+          "city": "Brisbane",
+          "country": "Australia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-04-26",
+          "venueName": "Hordern Pavilion",
+          "city": "Sydney",
+          "country": "Australia",
+          "venueCapacity": 5500
+        },
+        {
+          "date": "2024-04-24",
+          "venueName": "Auckland Town Hall",
+          "city": "Auckland",
+          "country": "New Zealand",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-03-24",
+          "venueName": "Center Stage",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-03-03",
+          "venueName": "Rockefeller Music Hall",
+          "city": "Oslo",
+          "country": "Norway",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-03-01",
+          "venueName": "Berns",
+          "city": "Stockholm",
+          "country": "Sweden",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-02-29",
+          "venueName": "Amager Bio",
+          "city": "Copenhagen",
+          "country": "Denmark",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-02-27",
+          "venueName": "Huxleys Neue Welt",
+          "city": "Berlin",
+          "country": "Germany",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-02-26",
+          "venueName": "The Max",
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-02-25",
+          "venueName": "The Max",
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-02-23",
+          "venueName": "Le Bataclan",
+          "city": "Paris",
+          "country": "France",
+          "venueCapacity": 1694
+        },
+        {
+          "date": "2024-02-22",
+          "venueName": "Ancienne Belgique",
+          "city": "Brussels",
+          "country": "Belgium",
+          "venueCapacity": 2000
+        },
+        {
+          "date": "2024-02-21",
+          "venueName": "Carlswerk Victoria",
+          "city": "Cologne",
+          "country": "Germany",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-02-20",
+          "venueName": "Le Bataclan",
+          "city": "Paris",
+          "country": "France",
+          "venueCapacity": 1694
+        },
+        {
+          "date": "2024-02-18",
+          "venueName": "Eventim Apollo",
+          "city": "London",
+          "country": "United Kingdom",
+          "venueCapacity": 3487
+        },
+        {
+          "date": "2024-02-17",
+          "venueName": "O2 Academy",
+          "city": "Birmingham",
+          "country": "United Kingdom",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-02-15",
+          "venueName": "O2 Apollo Manchester",
+          "city": "Manchester",
+          "country": "United Kingdom",
+          "venueCapacity": 3500
+        },
+        {
+          "date": "2024-02-14",
+          "venueName": "O2 Academy Glasgow",
+          "city": "Glasgow",
+          "country": "United Kingdom",
+          "venueCapacity": 2500
+        },
+        {
+          "date": "2024-02-12",
+          "venueName": "3Olympia Theatre",
+          "city": "Dublin",
+          "country": "Ireland",
+          "venueCapacity": 1289
+        },
+        {
+          "date": "2024-02-09",
+          "venueName": "Lisboa ao Vivo",
+          "city": "Lisbon",
+          "country": "Portugal",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-01-04",
+          "venueName": "Newark Symphony Hall",
+          "city": "Newark",
+          "country": "United States",
+          "venueCapacity": 3500
+        },
+        {
+          "date": "2023-12-01",
+          "venueName": "Marathon Music Works",
+          "city": "Nashville",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-11-24",
+          "venueName": "State Farm Arena",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": 20233
+        },
+        {
+          "date": "2023-11-22",
+          "venueName": "Kaseya Center",
+          "city": "Miami",
+          "country": "United States",
+          "venueCapacity": 19600
+        },
+        {
+          "date": "2023-11-21",
+          "venueName": "Hard Rock Live",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": 7000
+        },
+        {
+          "date": "2023-11-19",
+          "venueName": "The Fillmore",
+          "city": "Charlotte",
+          "country": "United States",
+          "venueCapacity": 1315
+        },
+        {
+          "date": "2023-11-18",
+          "venueName": "The Ritz",
+          "city": "Raleigh",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-11-16",
+          "venueName": "The Fillmore Philadelphia",
+          "city": "Philadelphia",
+          "country": "United States",
+          "venueCapacity": 1315
+        },
+        {
+          "date": "2023-11-14",
+          "venueName": "History",
+          "city": "Toronto",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-11-13",
+          "venueName": "History",
+          "city": "Toronto",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-11-11",
+          "venueName": "MTELUS",
+          "city": "Montreal",
+          "country": "Canada",
+          "venueCapacity": 2300
+        },
+        {
+          "date": "2023-11-10",
+          "venueName": "MGM Music Hall at Fenway",
+          "city": "Boston",
+          "country": "United States",
+          "venueCapacity": 5009
+        },
+        {
+          "date": "2023-11-08",
+          "venueName": "The Anthem",
+          "city": "Washington",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-11-06",
+          "venueName": "The Great Hall at Avant Gardner",
+          "city": "Brooklyn",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-11-05",
+          "venueName": "Hammerstein Ballroom",
+          "city": "New York",
+          "country": "United States",
+          "venueCapacity": 2500
+        },
+        {
+          "date": "2023-11-02",
+          "venueName": "The Fillmore Detroit",
+          "city": "Detroit",
+          "country": "United States",
+          "venueCapacity": 2900
+        },
+        {
+          "date": "2023-11-01",
+          "venueName": "Byline Bank Aragon Ballroom",
+          "city": "Chicago",
+          "country": "United States",
+          "venueCapacity": 5000
+        },
+        {
+          "date": "2023-10-26",
+          "venueName": "The Fillmore",
+          "city": "New Orleans",
+          "country": "United States",
+          "venueCapacity": 1315
+        },
+        {
+          "date": "2023-10-22",
+          "venueName": "Stubb's Bar-B-Q",
+          "city": "Austin",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-10-21",
+          "venueName": "The Pavilion",
+          "city": "Irving",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-10-21",
+          "venueName": "Theory Nightclub Uptown",
+          "city": "Dallas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-10-19",
+          "venueName": "The Pageant",
+          "city": "St. Louis",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-10-17",
+          "venueName": "Fillmore Auditorium",
+          "city": "Denver",
+          "country": "United States",
+          "venueCapacity": 3900
+        },
+        {
+          "date": "2023-10-15",
+          "venueName": "Rockwell",
+          "city": "Salt Lake City",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-10-13",
+          "venueName": "The Van Buren",
+          "city": "Phoenix",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-10-12",
+          "venueName": "SOMA",
+          "city": "San Diego",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-10-10",
+          "venueName": "YouTube Theater",
+          "city": "Inglewood",
+          "country": "United States",
+          "venueCapacity": 6000
+        },
+        {
+          "date": "2023-10-08",
+          "venueName": "Masonic Auditorium",
+          "city": "San Francisco",
+          "country": "United States",
+          "venueCapacity": 3481
+        },
+        {
+          "date": "2023-10-07",
+          "venueName": "Masonic Auditorium",
+          "city": "San Francisco",
+          "country": "United States",
+          "venueCapacity": 3481
+        },
+        {
+          "date": "2023-10-05",
+          "venueName": "WaMu Theater",
+          "city": "Seattle",
+          "country": "United States",
+          "venueCapacity": 68740
+        },
+        {
+          "date": "2023-10-04",
+          "venueName": "PNE Forum",
+          "city": "Vancouver",
+          "country": "Canada",
+          "venueCapacity": 5050
+        },
+        {
+          "date": "2023-10-01",
+          "venueName": "Alaska Airlines' Theater of the Clouds",
+          "city": "Portland",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-10-09",
+          "venueName": "Zilker Park",
+          "city": "Austin",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-09-04",
+          "venueName": "Temple Nightclub",
+          "city": "Denver",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-07-29",
+          "venueName": "Parc Jean-Drapeau",
+          "city": "Montreal",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-07-09",
+          "venueName": "Finsbury Park",
+          "city": "London",
+          "country": "United Kingdom",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-07-02",
+          "venueName": "Beekse Bergen",
+          "city": "Hilvarenbeek",
+          "country": "Netherlands",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-06-17",
+          "venueName": "Independence Ave",
+          "city": "Washington",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-05-28",
+          "venueName": "Waterfront Park",
+          "city": "Louisville",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2021-09-19",
+          "venueName": "Bacardi Stage",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2020-08-28",
+          "venueName": "Private Venue",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-11-01",
+          "venueName": "MGM Festival Grounds",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 85000
+        },
+        {
+          "date": "2019-10-17",
+          "venueName": "Addition Financial Arena",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": 10000
+        },
+        {
+          "date": "2019-10-05",
+          "venueName": "Centennial Park",
+          "city": "Sydney",
+          "country": "Australia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-10-05",
+          "venueName": "The Marquee",
+          "city": "Sydney",
+          "country": "Australia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-10-04",
+          "venueName": "Mount Smart Stadium",
+          "city": "Auckland",
+          "country": "New Zealand",
+          "venueCapacity": 25000
+        },
+        {
+          "date": "2019-09-29",
+          "venueName": "HBF Arena",
+          "city": "Perth",
+          "country": "Australia",
+          "venueCapacity": 16000
+        },
+        {
+          "date": "2019-09-28",
+          "venueName": "Brisbane Showgrounds",
+          "city": "Brisbane",
+          "country": "Australia",
+          "venueCapacity": 25490
+        },
+        {
+          "date": "2019-09-27",
+          "venueName": "Catani Gardens",
+          "city": "Melbourne",
+          "country": "Australia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-09-15",
+          "venueName": "Piedmont Park",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-09-08",
+          "venueName": "Olympiapark Berlin",
+          "city": "Berlin",
+          "country": "Germany",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-08-09",
+          "venueName": "Óbudai-Sziget",
+          "city": "Budapest",
+          "country": "Hungary",
+          "venueCapacity": 92000
+        },
+        {
+          "date": "2019-08-08",
+          "venueName": "Herdade da Casa Branca",
+          "city": "Zambujeira do Mar",
+          "country": "Portugal",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-08-03",
+          "venueName": "Bud Light Stage",
+          "city": "Chicago",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-07-21",
+          "venueName": "Jakarta International Expo",
+          "city": "Kota Administrasi Jakarta Utara",
+          "country": "Indonesia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-07-20",
+          "venueName": "Gohtong Jaya",
+          "city": "Genting Highlands",
+          "country": "Malaysia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-07-06",
+          "venueName": "Commodore Ballroom",
+          "city": "Vancouver",
+          "country": "Canada",
+          "venueCapacity": 990
+        },
+        {
+          "date": "2019-05-02",
+          "venueName": "Keith-Albee Performing Arts Center",
+          "city": "Huntington",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-04-06",
+          "venueName": "Dorothea Dix Park",
+          "city": "Raleigh",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-12-23",
+          "venueName": "Tabernacle",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-12-22",
+          "venueName": "Tabernacle",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-12-21",
+          "venueName": "Tabernacle",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-12-18",
+          "venueName": "The Fillmore Miami Beach at the Jackie Gleason Theater",
+          "city": "Miami Beach",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-12-17",
+          "venueName": "Hard Rock Live",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": 7000
+        },
+        {
+          "date": "2018-12-15",
+          "venueName": "Joy Theater",
+          "city": "New Orleans",
+          "country": "United States",
+          "venueCapacity": 1200
+        },
+        {
+          "date": "2018-12-14",
+          "venueName": "Revention Music Center",
+          "city": "Houston",
+          "country": "United States",
+          "venueCapacity": 3464
+        },
+        {
+          "date": "2018-12-12",
+          "venueName": "ACL Live at The Moody Theater",
+          "city": "Austin",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-12-11",
+          "venueName": "House of Blues",
+          "city": "Dallas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-12-10",
+          "venueName": "El Rey Theater",
+          "city": "Albuquerque",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-12-08",
+          "venueName": "The Van Buren",
+          "city": "Phoenix",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-12-06",
+          "venueName": "The Novo",
+          "city": "Los Angeles",
+          "country": "United States",
+          "venueCapacity": 2400
+        },
+        {
+          "date": "2018-12-03",
+          "venueName": "The Warfield",
+          "city": "San Francisco",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-12-02",
+          "venueName": "Fox Theater",
+          "city": "Oakland",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-11-30",
+          "venueName": "The Showbox SoDo",
+          "city": "Seattle",
+          "country": "United States",
+          "venueCapacity": 1150
+        },
+        {
+          "date": "2018-11-29",
+          "venueName": "Harbour Event & Convention Centre",
+          "city": "Vancouver",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-11-25",
+          "venueName": "7th Street Entry",
+          "city": "Minneapolis",
+          "country": "United States",
+          "venueCapacity": 1550
+        },
+        {
+          "date": "2018-11-23",
+          "venueName": "Riviera Theatre",
+          "city": "Chicago",
+          "country": "United States",
+          "venueCapacity": 2500
+        },
+        {
+          "date": "2018-11-20",
+          "venueName": "Mr. Smalls Theatre",
+          "city": "Millvale",
+          "country": "United States",
+          "venueCapacity": 1000
+        },
+        {
+          "date": "2018-11-18",
+          "venueName": "REBEL",
+          "city": "Toronto",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-11-16",
+          "venueName": "Agora",
+          "city": "Cleveland",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-11-15",
+          "venueName": "Terminal 5",
+          "city": "New York",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-11-14",
+          "venueName": "Hammerstein Ballroom",
+          "city": "New York",
+          "country": "United States",
+          "venueCapacity": 2500
+        },
+        {
+          "date": "2018-11-12",
+          "venueName": "The Fillmore Philadelphia",
+          "city": "Philadelphia",
+          "country": "United States",
+          "venueCapacity": 1315
+        },
+        {
+          "date": "2018-11-11",
+          "venueName": "The Anthem",
+          "city": "Washington",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-11-09",
+          "venueName": "House of Blues",
+          "city": "Boston",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-11-08",
+          "venueName": "Olympia de Montréal",
+          "city": "Montreal",
+          "country": "Canada",
+          "venueCapacity": 6000
+        },
+        {
+          "date": "2018-11-06",
+          "venueName": "The Ritz",
+          "city": "Raleigh",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-11-05",
+          "venueName": "The Fillmore",
+          "city": "Charlotte",
+          "country": "United States",
+          "venueCapacity": 1315
+        },
+        {
+          "date": "2018-11-03",
+          "venueName": "Marathon Music Works",
+          "city": "Nashville",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-11-02",
+          "venueName": "New Daisy Theatre",
+          "city": "Memphis",
+          "country": "United States",
+          "venueCapacity": 1083
+        },
+        {
+          "date": "2018-10-27",
+          "venueName": "Oude Zaal",
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-10-26",
+          "venueName": "Heaven",
+          "city": "London",
+          "country": "United Kingdom",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-10-18",
+          "venueName": "Powerstation",
+          "city": "Auckland",
+          "country": "New Zealand",
+          "venueCapacity": 1000
+        },
+        {
+          "date": "2018-10-16",
+          "venueName": "Enmore Theatre",
+          "city": "Sydney",
+          "country": "Australia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-10-13",
+          "venueName": "Eatons Hill Hotel & Function Centre",
+          "city": "Brisbane",
+          "country": "Australia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-10-12",
+          "venueName": "Forum Theatre",
+          "city": "Melbourne",
+          "country": "Australia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-10-06",
+          "venueName": "Cloof Wine Estate",
+          "city": "Darling",
+          "country": "South Africa",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-09-15",
+          "venueName": "Overland Park Golf Course",
+          "city": "Denver",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-09-01",
+          "venueName": "Benjamin Franklin Parkway",
+          "city": "Philadelphia",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-08-11",
+          "venueName": "Suvilahti",
+          "city": "Helsinki",
+          "country": "Finland",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-08-10",
+          "venueName": "Slottsskogen",
+          "city": "Gothenburg",
+          "country": "Sweden",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-08-09",
+          "venueName": "Tøyenparken",
+          "city": "Oslo",
+          "country": "Norway",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-08-01",
+          "venueName": "Isleta Amphitheater",
+          "city": "Albuquerque",
+          "country": "United States",
+          "venueCapacity": 12000
+        },
+        {
+          "date": "2018-07-29",
+          "venueName": "Hollywood Casino Amphitheatre",
+          "city": "Maryland Heights",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-07-27",
+          "venueName": "Ruoff Home Mortgage Music Center",
+          "city": "Noblesville",
+          "country": "United States",
+          "venueCapacity": 24790
+        },
+        {
+          "date": "2018-07-24",
+          "venueName": "Riverbend Music Center",
+          "city": "Cincinnati",
+          "country": "United States",
+          "venueCapacity": 20500
+        },
+        {
+          "date": "2018-07-22",
+          "venueName": "KeyBank Pavilion",
+          "city": "Burgettstown",
+          "country": "United States",
+          "venueCapacity": 23000
+        },
+        {
+          "date": "2018-07-21",
+          "venueName": "XFINITY Theatre",
+          "city": "Hartford",
+          "country": "United States",
+          "venueCapacity": 30000
+        },
+        {
+          "date": "2018-07-19",
+          "venueName": "Xfinity Center",
+          "city": "Mansfield",
+          "country": "United States",
+          "venueCapacity": 19900
+        },
+        {
+          "date": "2018-07-16",
+          "venueName": "Barclays Center",
+          "city": "Brooklyn",
+          "country": "United States",
+          "venueCapacity": 17732
+        },
+        {
+          "date": "2018-07-15",
+          "venueName": "Prudential Center",
+          "city": "Newark",
+          "country": "United States",
+          "venueCapacity": 17625
+        },
+        {
+          "date": "2018-07-14",
+          "venueName": "WOOHAH!",
+          "city": "Hilvarenbeek",
+          "country": "Netherlands",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-07-13",
+          "venueName": "Marlay Park",
+          "city": "Dublin",
+          "country": "Ireland",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-07-08",
+          "venueName": "Ferropolis",
+          "city": "Gräfenhainichen",
+          "country": "Germany",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-07-07",
+          "venueName": "Finsbury Park",
+          "city": "London",
+          "country": "United Kingdom",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-07-06",
+          "venueName": "Parc Astrid de Coronmeuse",
+          "city": "Liège",
+          "country": "Belgium",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-07-05",
+          "venueName": "Dyrskuepladsen",
+          "city": "Roskilde",
+          "country": "Denmark",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-07-03",
+          "venueName": "Cellairis Amphitheatre at Lakewood",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": 18920
+        },
+        {
+          "date": "2018-06-28",
+          "venueName": "Cynthia Woods Mitchell Pavilion",
+          "city": "The Woodlands",
+          "country": "United States",
+          "venueCapacity": 16500
+        },
+        {
+          "date": "2018-06-24",
+          "venueName": "Laugardalur Park",
+          "city": "Reykjavik",
+          "country": "Iceland",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-06-21",
+          "venueName": "Concord Pavilion",
+          "city": "Concord",
+          "country": "United States",
+          "venueCapacity": 12500
+        },
+        {
+          "date": "2018-06-01",
+          "venueName": "Randall's Island Park",
+          "city": "New York",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-04-22",
+          "venueName": "Empire Polo Club",
+          "city": "Indio",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-04-15",
+          "venueName": "Empire Polo Club",
+          "city": "Indio",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-12-31",
+          "venueName": "Claremont Showground",
+          "city": "Perth",
+          "country": "Australia",
+          "venueCapacity": 40000
+        },
+        {
+          "date": "2017-12-30",
+          "venueName": "Worsfold Farm",
+          "city": "Mangawhai",
+          "country": "New Zealand",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-11-29",
+          "venueName": "The Ritz Ybor",
+          "city": "Tampa",
+          "country": "United States",
+          "venueCapacity": 1114
+        },
+        {
+          "date": "2017-11-28",
+          "venueName": "Revolution Live",
+          "city": "Fort Lauderdale",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-11-27",
+          "venueName": "The Plaza Theatre",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-11-25",
+          "venueName": "Tabernacle",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-11-22",
+          "venueName": "9:30 Club",
+          "city": "Washington",
+          "country": "United States",
+          "venueCapacity": 1200
+        },
+        {
+          "date": "2017-11-20",
+          "venueName": "Brooklyn Steel",
+          "city": "Brooklyn",
+          "country": "United States",
+          "venueCapacity": 1800
+        },
+        {
+          "date": "2017-11-19",
+          "venueName": "Irving Plaza",
+          "city": "New York",
+          "country": "United States",
+          "venueCapacity": 1200
+        },
+        {
+          "date": "2017-11-17",
+          "venueName": "The Theatre of Living Arts",
+          "city": "Philadelphia",
+          "country": "United States",
+          "venueCapacity": 800
+        },
+        {
+          "date": "2017-11-16",
+          "venueName": "Royale",
+          "city": "Boston",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-11-15",
+          "venueName": "Théâtre Corona",
+          "city": "Montreal",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-11-14",
+          "venueName": "Danforth Music Hall",
+          "city": "Toronto",
+          "country": "Canada",
+          "venueCapacity": 1427
+        },
+        {
+          "date": "2017-11-13",
+          "venueName": "Majestic Theatre",
+          "city": "Detroit",
+          "country": "United States",
+          "venueCapacity": 1681
+        },
+        {
+          "date": "2017-11-10",
+          "venueName": "The Rave",
+          "city": "Milwaukee",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-11-09",
+          "venueName": "Granada Theater",
+          "city": "Lawrence",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-11-07",
+          "venueName": "Ogden Theatre",
+          "city": "Denver",
+          "country": "United States",
+          "venueCapacity": 1600
+        },
+        {
+          "date": "2017-11-06",
+          "venueName": "Rockwell",
+          "city": "Salt Lake City",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-11-04",
+          "venueName": "The Showbox SoDo",
+          "city": "Seattle",
+          "country": "United States",
+          "venueCapacity": 1150
+        },
+        {
+          "date": "2017-11-03",
+          "venueName": "Commodore Ballroom",
+          "city": "Vancouver",
+          "country": "Canada",
+          "venueCapacity": 990
+        },
+        {
+          "date": "2017-11-02",
+          "venueName": "Crystal Ballroom",
+          "city": "Portland",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-10-31",
+          "venueName": "The Regency Ballroom",
+          "city": "San Francisco",
+          "country": "United States",
+          "venueCapacity": 1423
+        },
+        {
+          "date": "2017-10-30",
+          "venueName": "The Catalyst",
+          "city": "Santa Cruz",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-10-28",
+          "venueName": "Exposition Park",
+          "city": "Los Angeles",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-10-20",
+          "venueName": "The Ballroom at Warehouse Live",
+          "city": "Houston",
+          "country": "United States",
+          "venueCapacity": 1300
+        },
+        {
+          "date": "2017-10-19",
+          "venueName": "Paper Tiger",
+          "city": "San Antonio",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-10-17",
+          "venueName": "Metro City Concert Club",
+          "city": "Perth",
+          "country": "Australia",
+          "venueCapacity": 2000
+        },
+        {
+          "date": "2017-10-15",
+          "venueName": "Hisense Arena",
+          "city": "Melbourne",
+          "country": "Australia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-10-14",
+          "venueName": "Riverstage",
+          "city": "Brisbane",
+          "country": "Australia",
+          "venueCapacity": 9500
+        },
+        {
+          "date": "2017-10-13",
+          "venueName": "Triple J Studios",
+          "city": "Sydney",
+          "country": "Australia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-10-13",
+          "venueName": "Hordern Pavilion",
+          "city": "Sydney",
+          "country": "Australia",
+          "venueCapacity": 5500
+        },
+        {
+          "date": "2017-10-12",
+          "venueName": "Hordern Pavilion",
+          "city": "Sydney",
+          "country": "Australia",
+          "venueCapacity": 5500
+        },
+        {
+          "date": "2017-10-11",
+          "venueName": "Metro Theatre",
+          "city": "Sydney",
+          "country": "Australia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-10-10",
+          "venueName": "Spark Arena",
+          "city": "Auckland",
+          "country": "New Zealand",
+          "venueCapacity": 13280
+        },
+        {
+          "date": "2017-10-07",
+          "venueName": "The Observatory North Park",
+          "city": "San Diego",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-08-06",
+          "venueName": "Grant Park",
+          "city": "Chicago",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-08-04",
+          "venueName": "Parc Jean-Drapeau",
+          "city": "Montreal",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-07-30",
+          "venueName": "Randall's Island Park",
+          "city": "New York",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-07-23",
+          "venueName": "Exposition Park",
+          "city": "Los Angeles",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-06-09",
+          "venueName": "U.S. Bank Arena",
+          "city": "Cincinnati",
+          "country": "United States",
+          "venueCapacity": 17556
+        },
+        {
+          "date": "2017-06-07",
+          "venueName": "Barclays Center",
+          "city": "Brooklyn",
+          "country": "United States",
+          "venueCapacity": 17732
+        },
+        {
+          "date": "2017-06-06",
+          "venueName": "Barclays Center",
+          "city": "Brooklyn",
+          "country": "United States",
+          "venueCapacity": 17732
+        },
+        {
+          "date": "2017-06-04",
+          "venueName": "Prudential Center",
+          "city": "Newark",
+          "country": "United States",
+          "venueCapacity": 17625
+        },
+        {
+          "date": "2017-06-03",
+          "venueName": "Nassau Veterans Memorial Coliseum",
+          "city": "Uniondale",
+          "country": "United States",
+          "venueCapacity": 16000
+        },
+        {
+          "date": "2017-06-02",
+          "venueName": "Mohegan Sun Arena",
+          "city": "Uncasville",
+          "country": "United States",
+          "venueCapacity": 9323
+        },
+        {
+          "date": "2017-05-30",
+          "venueName": "Centre Bell",
+          "city": "Montreal",
+          "country": "Canada",
+          "venueCapacity": 10000
+        },
+        {
+          "date": "2017-05-28",
+          "venueName": "Canadian Tire Centre",
+          "city": "Ottawa",
+          "country": "Canada",
+          "venueCapacity": 19000
+        },
+        {
+          "date": "2017-05-27",
+          "venueName": "Air Canada Centre",
+          "city": "Toronto",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-05-26",
+          "venueName": "Air Canada Centre",
+          "city": "Toronto",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-05-24",
+          "venueName": "The Palace of Auburn Hills",
+          "city": "Auburn Hills",
+          "country": "United States",
+          "venueCapacity": 22076
+        },
+        {
+          "date": "2017-05-23",
+          "venueName": "Allstate Arena",
+          "city": "Rosemont",
+          "country": "United States",
+          "venueCapacity": 18200
+        },
+        {
+          "date": "2017-05-19",
+          "venueName": "Boardwalk Hall",
+          "city": "Atlantic City",
+          "country": "United States",
+          "venueCapacity": 14770
+        },
+        {
+          "date": "2017-05-17",
+          "venueName": "Spectrum Center",
+          "city": "Charlotte",
+          "country": "United States",
+          "venueCapacity": 19444
+        },
+        {
+          "date": "2017-05-13",
+          "venueName": "Philips Arena",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": 20233
+        },
+        {
+          "date": "2017-05-12",
+          "venueName": "Amalie Arena",
+          "city": "Tampa",
+          "country": "United States",
+          "venueCapacity": 18500
+        },
+        {
+          "date": "2017-05-11",
+          "venueName": "BB&T Center",
+          "city": "Sunrise",
+          "country": "United States",
+          "venueCapacity": 20737
+        },
+        {
+          "date": "2017-05-09",
+          "venueName": "Smoothie King Center",
+          "city": "New Orleans",
+          "country": "United States",
+          "venueCapacity": 17971
+        },
+        {
+          "date": "2017-05-06",
+          "venueName": "Lakeside Lot C, Circuit of the Americas",
+          "city": "Austin",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-05-05",
+          "venueName": "Fair Park Coliseum",
+          "city": "Dallas",
+          "country": "United States",
+          "venueCapacity": 8513
+        },
+        {
+          "date": "2017-05-04",
+          "venueName": "American Airlines Center",
+          "city": "Dallas",
+          "country": "United States",
+          "venueCapacity": 19200
+        },
+        {
+          "date": "2017-05-02",
+          "venueName": "Talking Stick Resort Arena",
+          "city": "Phoenix",
+          "country": "United States",
+          "venueCapacity": 17071
+        },
+        {
+          "date": "2017-04-30",
+          "venueName": "The Forum",
+          "city": "Inglewood",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-04-29",
+          "venueName": "The Forum",
+          "city": "Inglewood",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-04-28",
+          "venueName": "SAP Center at San Jose",
+          "city": "San Jose",
+          "country": "United States",
+          "venueCapacity": 19190
+        },
+        {
+          "date": "2017-04-26",
+          "venueName": "KeyArena",
+          "city": "Seattle",
+          "country": "United States",
+          "venueCapacity": 18300
+        },
+        {
+          "date": "2017-04-25",
+          "venueName": "Rogers Arena",
+          "city": "Vancouver",
+          "country": "Canada",
+          "venueCapacity": 19193
+        },
+        {
+          "date": "2017-03-31",
+          "venueName": "SO36",
+          "city": "Berlin",
+          "country": "Germany",
+          "venueCapacity": null
+        },
+        {
+          "date": "2017-01-22",
+          "venueName": "The Mod Club",
+          "city": "Toronto",
+          "country": "Canada",
+          "venueCapacity": 618
+        }
+      ],
+      "countriesToured": 1,
+      "lastTourDate": "2026-11-27",
+      "managementType": "major-label",
+      "contactName": null,
+      "contactEmail": null,
+      "contactSource": "wikipedia",
+      "websiteUrl": "http://6lack.com",
+      "socialLinks": {
+        "instagram": "https://instagram.com/6lack",
+        "twitter": "https://twitter.com/6LACK",
+        "tiktok": "https://tiktok.com/@6lack",
+        "youtube": "https://youtube.com/channel/UCYRLqThkOVjysBOM6fgkqmQ",
+        "facebook": "https://facebook.com/6LACK"
+      },
+      "contactConfidence": "medium",
+      "newsArticles": [],
+      "hasUpcomingEvents": false,
+      "ticketmasterEvents": [],
+      "ticketmasterEventCount": 0,
+      "hasJamBaseEvents": false,
+      "jambaseEvents": [],
+      "jambaseEventCount": 0,
+      "isCurrentlyTouring": false,
+      "fitReasoning": [
+        "Recent ep (2026-11-27), already touring",
+        "3 shows in past 18 months across 1 country",
+        "Returning after a 14-month gap with strong new original material — comeback signal is solid",
+        "Average venue size 1,200 cap (Matthew's touring scale)",
+        "hip hop — a neutral-fit genre",
+        "Major label (Love RenaissanceInterscope) — likely represented, harder to reach"
+      ]
+    },
+    {
+      "rank": 11,
       "artist": "Isaia Huron",
       "firstSeen": "2026-08-03T16:12:48.297Z",
       "spotifyId": null,
@@ -9738,7 +11509,7 @@
       ]
     },
     {
-      "rank": 11,
+      "rank": 12,
       "artist": "Greek",
       "firstSeen": "2026-08-24T07:14:38.371Z",
       "spotifyId": null,
@@ -10030,7 +11801,7 @@
       ]
     },
     {
-      "rank": 12,
+      "rank": 13,
       "artist": "Wink",
       "firstSeen": "2026-10-19T12:49:02.431Z",
       "spotifyId": null,
@@ -10969,7 +12740,7 @@
       ]
     },
     {
-      "rank": 13,
+      "rank": 14,
       "artist": "Troye Sivan",
       "firstSeen": "2026-11-09T15:55:40.033Z",
       "spotifyId": null,
@@ -13195,7 +14966,7 @@
       ]
     },
     {
-      "rank": 14,
+      "rank": 15,
       "artist": "Sharc",
       "firstSeen": "2026-11-23T17:52:38.751Z",
       "spotifyId": null,
@@ -13373,7 +15144,7 @@
       ]
     },
     {
-      "rank": 15,
+      "rank": 16,
       "artist": "Yellow Claw",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -15644,7 +17415,7 @@
       ]
     },
     {
-      "rank": 16,
+      "rank": 17,
       "artist": "Dabin",
       "firstSeen": "2026-07-27T16:00:04.774Z",
       "spotifyId": null,
@@ -16421,7 +18192,2672 @@
       ]
     },
     {
-      "rank": 17,
+      "rank": 18,
+      "artist": "Excision",
+      "firstSeen": "2026-11-30T18:57:23.372Z",
+      "spotifyId": null,
+      "deezerId": 398333,
+      "mbid": "733c6e6f-0306-403e-9243-82b16a4f82d8",
+      "listeners": null,
+      "lastfmListeners": 560605,
+      "lastfmTags": [
+        "dubstep",
+        "darkstep",
+        "electronic",
+        "grime",
+        "dark"
+      ],
+      "lastfmBio": "Excision, real name Jeff Abel (born 29 April 1986), is a Canadian DJ and electronic music producer.  \n\nActive since 2006, his first release, \"Warning\", was in 2007. Abel released his first Shambhala Mix in 2008, a compilation of dubstep songs. In 2009, Abel released his first EP titled \"Boom\" on his own label \"Rottun Recordings.\" He released an annual Shambhala mix album in the third quarter of each year until 2016.\n\nIn 2017, Excision announced the inaugural year of his own dinosaur-themed music festival, Lost Lands. Read more on Last.fm",
+      "audiodbBio": null,
+      "discogsVerified": true,
+      "releaseDate": "2026-11-06",
+      "releaseName": "Give You Love",
+      "genre": "dubstep",
+      "genreTier": 2,
+      "imageUrl": "https://cdn-images.dzcdn.net/images/artist/4ae646ba4e91f3b1271c6e925cef65be/1000x1000-000000-80-0-0.jpg",
+      "recentReleases": [
+        {
+          "name": "Give You Love",
+          "imageUrl": "https://cdn-images.dzcdn.net/images/cover/a5b92d6071a9e50014a0b85655b56993/1000x1000-000000-80-0-0.jpg",
+          "releaseDate": "2026-11-06",
+          "releaseType": "single"
+        },
+        {
+          "name": "True Killers",
+          "imageUrl": "https://cdn-images.dzcdn.net/images/cover/7eb88c9e8ecf35baf4256b6d3c0b5dc9/1000x1000-000000-80-0-0.jpg",
+          "releaseDate": "2026-10-02",
+          "releaseType": "single"
+        }
+      ],
+      "fullOriginalReleaseCount": 2,
+      "selfRemixReleaseCount": 0,
+      "otherRemixReleaseCount": 0,
+      "releaseQualityScore": 1,
+      "finalScore": 84,
+      "priority": "high",
+      "baseScore": 84,
+      "genreMultiplier": 1,
+      "scoring": {
+        "touring": 25,
+        "listeners": 10,
+        "accessibility": 14,
+        "likelihood": 25,
+        "growth": 10,
+        "ticketmasterBonus": 0,
+        "jambaseBonus": 0,
+        "baseScore": 84,
+        "genreMultiplier": 1,
+        "finalScore": 84,
+        "comebackGapMonths": 15.14454664914586
+      },
+      "tourCount": 64,
+      "avgVenueSize": 15459,
+      "topVenues": [
+        {
+          "name": "Fan Park",
+          "capacity": 61038,
+          "city": "Edmonton",
+          "country": "Canada"
+        },
+        {
+          "name": "Huntington Bank Pavilion at Northerly Island",
+          "capacity": 30000,
+          "city": "Chicago",
+          "country": "United States"
+        },
+        {
+          "name": "The Gorge Amphitheatre",
+          "capacity": 27500,
+          "city": "George",
+          "country": "United States"
+        }
+      ],
+      "tourHistory": [
+        {
+          "date": "2026-10-30",
+          "venueName": "National Orange Show Events Center",
+          "city": "San Bernardino",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-10-23",
+          "venueName": "Spirit of the Suwannee Music Park",
+          "city": "Live Oak",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-10-22",
+          "venueName": "Spirit of the Suwannee Music Park",
+          "city": "Live Oak",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-09-20",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2026-09-20",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2026-09-18",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2026-09-12",
+          "venueName": "Wildwood Outdoor Education Center",
+          "city": "La Cygne",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-22",
+          "venueName": "Outdoors",
+          "city": "Worcester",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-16",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2026-08-16",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2026-08-14",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2026-08-07",
+          "venueName": "Pocono Raceway",
+          "city": "Long Pond",
+          "country": "United States",
+          "venueCapacity": 2021
+        },
+        {
+          "date": "2026-08-01",
+          "venueName": "Fiddler's Green Amphitheatre",
+          "city": "Greenwood Village",
+          "country": "United States",
+          "venueCapacity": 18000
+        },
+        {
+          "date": "2026-07-31",
+          "venueName": "Fiddler's Green Amphitheatre",
+          "city": "Greenwood Village",
+          "country": "United States",
+          "venueCapacity": 18000
+        },
+        {
+          "date": "2026-06-25",
+          "venueName": "Double JJ Ranch",
+          "city": "Rothbury",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-06-07",
+          "venueName": "Huntington Bank Pavilion at Northerly Island",
+          "city": "Chicago",
+          "country": "United States",
+          "venueCapacity": 30000
+        },
+        {
+          "date": "2026-06-07",
+          "venueName": "Cermak Hall",
+          "city": "Chicago",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-05-31",
+          "venueName": "Echostage",
+          "city": "Washington",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-04-25",
+          "venueName": "Downtown Events Center",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 7000
+        },
+        {
+          "date": "2026-04-24",
+          "venueName": "Downtown Events Center",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 7000
+        },
+        {
+          "date": "2026-03-28",
+          "venueName": "Bayfront Park",
+          "city": "Miami",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-03-14",
+          "venueName": "Bill Graham Civic Auditorium",
+          "city": "San Francisco",
+          "country": "United States",
+          "venueCapacity": 8500
+        },
+        {
+          "date": "2026-03-13",
+          "venueName": "Bill Graham Civic Auditorium",
+          "city": "San Francisco",
+          "country": "United States",
+          "venueCapacity": 8500
+        },
+        {
+          "date": "2026-03-07",
+          "venueName": "Kia Forum",
+          "city": "Inglewood",
+          "country": "United States",
+          "venueCapacity": 17500
+        },
+        {
+          "date": "2026-03-06",
+          "venueName": "Kia Forum",
+          "city": "Inglewood",
+          "country": "United States",
+          "venueCapacity": 17500
+        },
+        {
+          "date": "2026-02-28",
+          "venueName": "713 Music Hall",
+          "city": "Houston",
+          "country": "United States",
+          "venueCapacity": 5000
+        },
+        {
+          "date": "2026-02-27",
+          "venueName": "713 Music Hall",
+          "city": "Houston",
+          "country": "United States",
+          "venueCapacity": 5000
+        },
+        {
+          "date": "2026-02-26",
+          "venueName": "The Criterion",
+          "city": "Oklahoma City",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-02-24",
+          "venueName": "The Pinnacle",
+          "city": "Nashville",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-02-23",
+          "venueName": "The Andrew J. Brady Music Center",
+          "city": "Cincinnati",
+          "country": "United States",
+          "venueCapacity": 8000
+        },
+        {
+          "date": "2026-02-22",
+          "venueName": "Buffalo RiverWorks",
+          "city": "Buffalo",
+          "country": "United States",
+          "venueCapacity": 6000
+        },
+        {
+          "date": "2026-02-21",
+          "venueName": "Place Bell",
+          "city": "Laval",
+          "country": "Canada",
+          "venueCapacity": 10172
+        },
+        {
+          "date": "2026-02-20",
+          "venueName": "Place Bell",
+          "city": "Laval",
+          "country": "Canada",
+          "venueCapacity": 10172
+        },
+        {
+          "date": "2026-02-19",
+          "venueName": "MGM Music Hall at Fenway",
+          "city": "Boston",
+          "country": "United States",
+          "venueCapacity": 5009
+        },
+        {
+          "date": "2026-02-08",
+          "venueName": "Tacoma Dome",
+          "city": "Tacoma",
+          "country": "United States",
+          "venueCapacity": 21000
+        },
+        {
+          "date": "2026-02-07",
+          "venueName": "Tacoma Dome",
+          "city": "Tacoma",
+          "country": "United States",
+          "venueCapacity": 21000
+        },
+        {
+          "date": "2026-02-06",
+          "venueName": "Tacoma Dome",
+          "city": "Tacoma",
+          "country": "United States",
+          "venueCapacity": 21000
+        },
+        {
+          "date": "2025-12-31",
+          "venueName": "Colorado Convention Center",
+          "city": "Denver",
+          "country": "United States",
+          "venueCapacity": 3472
+        },
+        {
+          "date": "2025-12-20",
+          "venueName": "Minneapolis Armory",
+          "city": "Minneapolis",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-12-19",
+          "venueName": "Minneapolis Armory",
+          "city": "Minneapolis",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-11-08",
+          "venueName": "Tinker Field",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": 5014
+        },
+        {
+          "date": "2025-10-25",
+          "venueName": "Hengqin Chimelong Bay Hotel",
+          "city": "Zhuhai",
+          "country": "China",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-09-21",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2025-09-21",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2025-09-19",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2025-09-13",
+          "venueName": "Subaru Park",
+          "city": "Chester",
+          "country": "United States",
+          "venueCapacity": 18500
+        },
+        {
+          "date": "2025-09-12",
+          "venueName": "Rawhide Western Town and Event Center",
+          "city": "Chandler",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-09-06",
+          "venueName": "Wildwood Outdoor Education Center",
+          "city": "La Cygne",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-09-05",
+          "venueName": "Fan Park",
+          "city": "Edmonton",
+          "country": "Canada",
+          "venueCapacity": 61038
+        },
+        {
+          "date": "2025-08-30",
+          "venueName": "House of Blues",
+          "city": "Chicago",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-08-30",
+          "venueName": "Seatgeek Stadium",
+          "city": "Bridgeview",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2025-08-29",
+          "venueName": "Encore Beach Club",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-08-17",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2025-08-17",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2025-08-15",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2025-08-03",
+          "venueName": "Downsview Park",
+          "city": "Toronto",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-08-02",
+          "venueName": "Fiddler's Green Amphitheatre",
+          "city": "Greenwood Village",
+          "country": "United States",
+          "venueCapacity": 18000
+        },
+        {
+          "date": "2025-08-01",
+          "venueName": "Fiddler's Green Amphitheatre",
+          "city": "Greenwood Village",
+          "country": "United States",
+          "venueCapacity": 18000
+        },
+        {
+          "date": "2025-07-18",
+          "venueName": "The Brooklyn Mirage",
+          "city": "Brooklyn",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-07-17",
+          "venueName": "The Brooklyn Mirage",
+          "city": "Brooklyn",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-07-05",
+          "venueName": "Encore Beach Club",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-07-04",
+          "venueName": "Kristalpark",
+          "city": "Lommel",
+          "country": "Belgium",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-06-22",
+          "venueName": "The Lot",
+          "city": "Ottawa",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-05-31",
+          "venueName": "Orlando Amphitheater",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": null
+        }
+      ],
+      "fullTourHistory": [
+        {
+          "date": "2026-10-30",
+          "venueName": "National Orange Show Events Center",
+          "city": "San Bernardino",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-10-23",
+          "venueName": "Spirit of the Suwannee Music Park",
+          "city": "Live Oak",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-10-22",
+          "venueName": "Spirit of the Suwannee Music Park",
+          "city": "Live Oak",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-09-20",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2026-09-20",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2026-09-18",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2026-09-12",
+          "venueName": "Wildwood Outdoor Education Center",
+          "city": "La Cygne",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-22",
+          "venueName": "Outdoors",
+          "city": "Worcester",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-16",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2026-08-16",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2026-08-14",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2026-08-07",
+          "venueName": "Pocono Raceway",
+          "city": "Long Pond",
+          "country": "United States",
+          "venueCapacity": 2021
+        },
+        {
+          "date": "2026-08-01",
+          "venueName": "Fiddler's Green Amphitheatre",
+          "city": "Greenwood Village",
+          "country": "United States",
+          "venueCapacity": 18000
+        },
+        {
+          "date": "2026-07-31",
+          "venueName": "Fiddler's Green Amphitheatre",
+          "city": "Greenwood Village",
+          "country": "United States",
+          "venueCapacity": 18000
+        },
+        {
+          "date": "2026-06-25",
+          "venueName": "Double JJ Ranch",
+          "city": "Rothbury",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-06-07",
+          "venueName": "Huntington Bank Pavilion at Northerly Island",
+          "city": "Chicago",
+          "country": "United States",
+          "venueCapacity": 30000
+        },
+        {
+          "date": "2026-06-07",
+          "venueName": "Cermak Hall",
+          "city": "Chicago",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-05-31",
+          "venueName": "Echostage",
+          "city": "Washington",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-04-25",
+          "venueName": "Downtown Events Center",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 7000
+        },
+        {
+          "date": "2026-04-24",
+          "venueName": "Downtown Events Center",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 7000
+        },
+        {
+          "date": "2026-03-28",
+          "venueName": "Bayfront Park",
+          "city": "Miami",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-03-14",
+          "venueName": "Bill Graham Civic Auditorium",
+          "city": "San Francisco",
+          "country": "United States",
+          "venueCapacity": 8500
+        },
+        {
+          "date": "2026-03-13",
+          "venueName": "Bill Graham Civic Auditorium",
+          "city": "San Francisco",
+          "country": "United States",
+          "venueCapacity": 8500
+        },
+        {
+          "date": "2026-03-07",
+          "venueName": "Kia Forum",
+          "city": "Inglewood",
+          "country": "United States",
+          "venueCapacity": 17500
+        },
+        {
+          "date": "2026-03-06",
+          "venueName": "Kia Forum",
+          "city": "Inglewood",
+          "country": "United States",
+          "venueCapacity": 17500
+        },
+        {
+          "date": "2026-02-28",
+          "venueName": "713 Music Hall",
+          "city": "Houston",
+          "country": "United States",
+          "venueCapacity": 5000
+        },
+        {
+          "date": "2026-02-27",
+          "venueName": "713 Music Hall",
+          "city": "Houston",
+          "country": "United States",
+          "venueCapacity": 5000
+        },
+        {
+          "date": "2026-02-26",
+          "venueName": "The Criterion",
+          "city": "Oklahoma City",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-02-24",
+          "venueName": "The Pinnacle",
+          "city": "Nashville",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-02-23",
+          "venueName": "The Andrew J. Brady Music Center",
+          "city": "Cincinnati",
+          "country": "United States",
+          "venueCapacity": 8000
+        },
+        {
+          "date": "2026-02-22",
+          "venueName": "Buffalo RiverWorks",
+          "city": "Buffalo",
+          "country": "United States",
+          "venueCapacity": 6000
+        },
+        {
+          "date": "2026-02-21",
+          "venueName": "Place Bell",
+          "city": "Laval",
+          "country": "Canada",
+          "venueCapacity": 10172
+        },
+        {
+          "date": "2026-02-20",
+          "venueName": "Place Bell",
+          "city": "Laval",
+          "country": "Canada",
+          "venueCapacity": 10172
+        },
+        {
+          "date": "2026-02-19",
+          "venueName": "MGM Music Hall at Fenway",
+          "city": "Boston",
+          "country": "United States",
+          "venueCapacity": 5009
+        },
+        {
+          "date": "2026-02-08",
+          "venueName": "Tacoma Dome",
+          "city": "Tacoma",
+          "country": "United States",
+          "venueCapacity": 21000
+        },
+        {
+          "date": "2026-02-07",
+          "venueName": "Tacoma Dome",
+          "city": "Tacoma",
+          "country": "United States",
+          "venueCapacity": 21000
+        },
+        {
+          "date": "2026-02-06",
+          "venueName": "Tacoma Dome",
+          "city": "Tacoma",
+          "country": "United States",
+          "venueCapacity": 21000
+        },
+        {
+          "date": "2025-12-31",
+          "venueName": "Colorado Convention Center",
+          "city": "Denver",
+          "country": "United States",
+          "venueCapacity": 3472
+        },
+        {
+          "date": "2025-12-20",
+          "venueName": "Minneapolis Armory",
+          "city": "Minneapolis",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-12-19",
+          "venueName": "Minneapolis Armory",
+          "city": "Minneapolis",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-11-08",
+          "venueName": "Tinker Field",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": 5014
+        },
+        {
+          "date": "2025-10-25",
+          "venueName": "Hengqin Chimelong Bay Hotel",
+          "city": "Zhuhai",
+          "country": "China",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-09-21",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2025-09-21",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2025-09-19",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2025-09-13",
+          "venueName": "Subaru Park",
+          "city": "Chester",
+          "country": "United States",
+          "venueCapacity": 18500
+        },
+        {
+          "date": "2025-09-12",
+          "venueName": "Rawhide Western Town and Event Center",
+          "city": "Chandler",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-09-06",
+          "venueName": "Wildwood Outdoor Education Center",
+          "city": "La Cygne",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-09-05",
+          "venueName": "Fan Park",
+          "city": "Edmonton",
+          "country": "Canada",
+          "venueCapacity": 61038
+        },
+        {
+          "date": "2025-08-30",
+          "venueName": "House of Blues",
+          "city": "Chicago",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-08-30",
+          "venueName": "Seatgeek Stadium",
+          "city": "Bridgeview",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2025-08-29",
+          "venueName": "Encore Beach Club",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-08-17",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2025-08-17",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2025-08-15",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2025-08-03",
+          "venueName": "Downsview Park",
+          "city": "Toronto",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-08-02",
+          "venueName": "Fiddler's Green Amphitheatre",
+          "city": "Greenwood Village",
+          "country": "United States",
+          "venueCapacity": 18000
+        },
+        {
+          "date": "2025-08-01",
+          "venueName": "Fiddler's Green Amphitheatre",
+          "city": "Greenwood Village",
+          "country": "United States",
+          "venueCapacity": 18000
+        },
+        {
+          "date": "2025-07-18",
+          "venueName": "The Brooklyn Mirage",
+          "city": "Brooklyn",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-07-17",
+          "venueName": "The Brooklyn Mirage",
+          "city": "Brooklyn",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-07-05",
+          "venueName": "Encore Beach Club",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-07-04",
+          "venueName": "Kristalpark",
+          "city": "Lommel",
+          "country": "Belgium",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-06-22",
+          "venueName": "The Lot",
+          "city": "Ottawa",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-05-31",
+          "venueName": "Orlando Amphitheater",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-05-29",
+          "venueName": "SILO",
+          "city": "Dallas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-05-18",
+          "venueName": "Las Vegas Motor Speedway",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 80000
+        },
+        {
+          "date": "2025-05-15",
+          "venueName": "Encore Beach Club",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-05-04",
+          "venueName": "XS Nightclub",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-04-20",
+          "venueName": "Hordern Pavilion",
+          "city": "Sydney",
+          "country": "Australia",
+          "venueCapacity": 5500
+        },
+        {
+          "date": "2025-04-19",
+          "venueName": "Brisbane Showgrounds",
+          "city": "Brisbane",
+          "country": "Australia",
+          "venueCapacity": 25490
+        },
+        {
+          "date": "2025-04-18",
+          "venueName": "Wellington Square",
+          "city": "Perth",
+          "country": "Australia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-04-17",
+          "venueName": "The Trusts Arena",
+          "city": "Auckland",
+          "country": "New Zealand",
+          "venueCapacity": 4901
+        },
+        {
+          "date": "2025-03-28",
+          "venueName": "National Orange Show Events Center",
+          "city": "San Bernardino",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-02-21",
+          "venueName": "Nova SD",
+          "city": "San Diego",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2025-02-09",
+          "venueName": "Tacoma Dome",
+          "city": "Tacoma",
+          "country": "United States",
+          "venueCapacity": 21000
+        },
+        {
+          "date": "2025-02-08",
+          "venueName": "Tacoma Dome",
+          "city": "Tacoma",
+          "country": "United States",
+          "venueCapacity": 21000
+        },
+        {
+          "date": "2025-02-07",
+          "venueName": "Tacoma Dome",
+          "city": "Tacoma",
+          "country": "United States",
+          "venueCapacity": 21000
+        },
+        {
+          "date": "2025-02-01",
+          "venueName": "Bill Graham Civic Auditorium",
+          "city": "San Francisco",
+          "country": "United States",
+          "venueCapacity": 8500
+        },
+        {
+          "date": "2025-01-31",
+          "venueName": "Bill Graham Civic Auditorium",
+          "city": "San Francisco",
+          "country": "United States",
+          "venueCapacity": 8500
+        },
+        {
+          "date": "2025-01-01",
+          "venueName": "Masonic Temple Theatre",
+          "city": "Detroit",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-12-31",
+          "venueName": "Masonic Temple Theatre",
+          "city": "Detroit",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-12-30",
+          "venueName": "Phoenix Raceway",
+          "city": "Avondale",
+          "country": "United States",
+          "venueCapacity": 42000
+        },
+        {
+          "date": "2024-12-30",
+          "venueName": "Colorado Convention Center",
+          "city": "Denver",
+          "country": "United States",
+          "venueCapacity": 3472
+        },
+        {
+          "date": "2024-12-29",
+          "venueName": "Dallas Market Hall",
+          "city": "Dallas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-12-28",
+          "venueName": "Mana Wynwood Convention Center",
+          "city": "Miami",
+          "country": "United States",
+          "venueCapacity": 75000
+        },
+        {
+          "date": "2024-12-27",
+          "venueName": "Mana Wynwood Convention Center",
+          "city": "Miami",
+          "country": "United States",
+          "venueCapacity": 75000
+        },
+        {
+          "date": "2024-11-30",
+          "venueName": "Queen Mary Waterfront",
+          "city": "Long Beach",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-09-22",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2024-09-21",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2024-09-20",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2024-09-19",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2024-08-16",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2024-08-10",
+          "venueName": "Pocono Raceway",
+          "city": "Long Pond",
+          "country": "United States",
+          "venueCapacity": 2021
+        },
+        {
+          "date": "2024-06-23",
+          "venueName": "Double JJ Ranch",
+          "city": "Rothbury",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-22",
+          "venueName": "The Pavilion",
+          "city": "Irving",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-21",
+          "venueName": "The Pavilion",
+          "city": "Irving",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-20",
+          "venueName": "Boeing Center at Tech Port",
+          "city": "San Antonio",
+          "country": "United States",
+          "venueCapacity": 3100
+        },
+        {
+          "date": "2024-06-19",
+          "venueName": "The Criterion",
+          "city": "Oklahoma City",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-18",
+          "venueName": "Vibrant Music Hall",
+          "city": "Waukee",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-16",
+          "venueName": "KEMBA Live!",
+          "city": "Columbus",
+          "country": "United States",
+          "venueCapacity": 2300
+        },
+        {
+          "date": "2024-06-15",
+          "venueName": "Outdoors",
+          "city": "Pittsburgh",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-13",
+          "venueName": "The Rave",
+          "city": "Milwaukee",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-11",
+          "venueName": "Cable Dahmer Arena",
+          "city": "Independence",
+          "country": "United States",
+          "venueCapacity": 5800
+        },
+        {
+          "date": "2024-06-09",
+          "venueName": "Sky SLC",
+          "city": "Salt Lake City",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-08",
+          "venueName": "Saltair",
+          "city": "Magna",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-06",
+          "venueName": "Ford Amphitheater",
+          "city": "Nampa",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-04",
+          "venueName": "KettleHouse Amphitheater",
+          "city": "Bonner",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-01",
+          "venueName": "ReelWorks",
+          "city": "Denver",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-06-01",
+          "venueName": "Denver Coliseum",
+          "city": "Denver",
+          "country": "United States",
+          "venueCapacity": 10500
+        },
+        {
+          "date": "2024-05-31",
+          "venueName": "Denver Coliseum",
+          "city": "Denver",
+          "country": "United States",
+          "venueCapacity": 10500
+        },
+        {
+          "date": "2024-05-26",
+          "venueName": "Indianapolis Motor Speedway",
+          "city": "Speedway",
+          "country": "United States",
+          "venueCapacity": 257325
+        },
+        {
+          "date": "2024-05-19",
+          "venueName": "Las Vegas Motor Speedway",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 80000
+        },
+        {
+          "date": "2024-05-16",
+          "venueName": "Encore Beach Club",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-04-28",
+          "venueName": "Paradisus",
+          "city": "Cancún",
+          "country": "Mexico",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-04-27",
+          "venueName": "Paradisus",
+          "city": "Cancún",
+          "country": "Mexico",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-04-26",
+          "venueName": "Paradisus",
+          "city": "Cancún",
+          "country": "Mexico",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-04-13",
+          "venueName": "Kia Forum",
+          "city": "Inglewood",
+          "country": "United States",
+          "venueCapacity": 17500
+        },
+        {
+          "date": "2024-04-13",
+          "venueName": "Academy LA",
+          "city": "Los Angeles",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-04-12",
+          "venueName": "Avalon",
+          "city": "Los Angeles",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-04-12",
+          "venueName": "Kia Forum",
+          "city": "Inglewood",
+          "country": "United States",
+          "venueCapacity": 17500
+        },
+        {
+          "date": "2024-03-30",
+          "venueName": "CFG Bank Arena",
+          "city": "Baltimore",
+          "country": "United States",
+          "venueCapacity": 14000
+        },
+        {
+          "date": "2024-03-29",
+          "venueName": "CFG Bank Arena",
+          "city": "Baltimore",
+          "country": "United States",
+          "venueCapacity": 14000
+        },
+        {
+          "date": "2024-03-27",
+          "venueName": "The Andrew J. Brady Music Center",
+          "city": "Cincinnati",
+          "country": "United States",
+          "venueCapacity": 8000
+        },
+        {
+          "date": "2024-03-26",
+          "venueName": "Masonic Temple Theatre",
+          "city": "Detroit",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-03-24",
+          "venueName": "MGM Music Hall at Fenway",
+          "city": "Boston",
+          "country": "United States",
+          "venueCapacity": 5009
+        },
+        {
+          "date": "2024-03-23",
+          "venueName": "Bayfront Park",
+          "city": "Miami",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-03-22",
+          "venueName": "UBS Arena",
+          "city": "Elmont",
+          "country": "United States",
+          "venueCapacity": 19000
+        },
+        {
+          "date": "2024-03-20",
+          "venueName": "Buffalo RiverWorks",
+          "city": "Buffalo",
+          "country": "United States",
+          "venueCapacity": 6000
+        },
+        {
+          "date": "2024-03-19",
+          "venueName": "Buffalo RiverWorks",
+          "city": "Buffalo",
+          "country": "United States",
+          "venueCapacity": 6000
+        },
+        {
+          "date": "2024-03-16",
+          "venueName": "Place Bell",
+          "city": "Laval",
+          "country": "Canada",
+          "venueCapacity": 10172
+        },
+        {
+          "date": "2024-03-15",
+          "venueName": "The Theatre at Great Canadian Casino Resort",
+          "city": "Toronto",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-03-14",
+          "venueName": "The Theatre at Great Canadian Casino Resort",
+          "city": "Toronto",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-03-12",
+          "venueName": "The Factory",
+          "city": "Chesterfield",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-03-10",
+          "venueName": "Steelhouse Omaha",
+          "city": "Omaha",
+          "country": "United States",
+          "venueCapacity": 3000
+        },
+        {
+          "date": "2024-03-09",
+          "venueName": "Minneapolis Armory",
+          "city": "Minneapolis",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-03-08",
+          "venueName": "Minneapolis Armory",
+          "city": "Minneapolis",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-03-02",
+          "venueName": "Pacific Colluseum Vancouver",
+          "city": "Vancouver",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-02-19",
+          "venueName": "Revel Entertainment Center",
+          "city": "Albuquerque",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-02-18",
+          "venueName": "Tucson Convention Center",
+          "city": "Tucson",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2024-02-17",
+          "venueName": "Downtown Events Center",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 7000
+        },
+        {
+          "date": "2024-02-16",
+          "venueName": "Downtown Events Center",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 7000
+        },
+        {
+          "date": "2024-02-09",
+          "venueName": "Bill Graham Civic Auditorium",
+          "city": "San Francisco",
+          "country": "United States",
+          "venueCapacity": 8500
+        },
+        {
+          "date": "2024-02-04",
+          "venueName": "Tacoma Dome",
+          "city": "Tacoma",
+          "country": "United States",
+          "venueCapacity": 21000
+        },
+        {
+          "date": "2023-12-22",
+          "venueName": "Navy Pier",
+          "city": "Chicago",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-11-25",
+          "venueName": "The Queen Mary",
+          "city": "Long Beach",
+          "country": "United States",
+          "venueCapacity": 2140
+        },
+        {
+          "date": "2023-11-24",
+          "venueName": "The Queen Mary",
+          "city": "Long Beach",
+          "country": "United States",
+          "venueCapacity": 2140
+        },
+        {
+          "date": "2023-11-11",
+          "venueName": "Tinker Field",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": 5014
+        },
+        {
+          "date": "2023-11-11",
+          "venueName": "The Vanguard",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-09-30",
+          "venueName": "Phoenix Raceway",
+          "city": "Avondale",
+          "country": "United States",
+          "venueCapacity": 42000
+        },
+        {
+          "date": "2023-09-29",
+          "venueName": "Phoenix Raceway",
+          "city": "Avondale",
+          "country": "United States",
+          "venueCapacity": 42000
+        },
+        {
+          "date": "2023-09-24",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2023-09-24",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2023-09-22",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2023-09-21",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2023-08-18",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2023-08-13",
+          "venueName": "Pimlico Race Course",
+          "city": "Baltimore",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-06-25",
+          "venueName": "Stadium Stage",
+          "city": "Ottawa",
+          "country": "Canada",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2023-06-11",
+          "venueName": "The Brooklyn Mirage",
+          "city": "Brooklyn",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-06-10",
+          "venueName": "Orlando Amphitheater",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-06-10",
+          "venueName": "Orlando Amphitheater",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-06-09",
+          "venueName": "Orlando Amphitheater",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-05-26",
+          "venueName": "Sunshine Stage",
+          "city": "Chillicothe",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-05-21",
+          "venueName": "Las Vegas Motor Speedway",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 80000
+        },
+        {
+          "date": "2023-05-20",
+          "venueName": "Las Vegas Motor Speedway",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 80000
+        },
+        {
+          "date": "2023-04-30",
+          "venueName": "Paradisus",
+          "city": "Cancún",
+          "country": "Mexico",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-04-29",
+          "venueName": "Paradisus",
+          "city": "Cancún",
+          "country": "Mexico",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-04-28",
+          "venueName": "Paradisus",
+          "city": "Cancún",
+          "country": "Mexico",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-03-24",
+          "venueName": "National Orange Show Events Center",
+          "city": "San Bernardino",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-03-23",
+          "venueName": "Exchange",
+          "city": "Los Angeles",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-03-03",
+          "venueName": "Echostage",
+          "city": "Washington",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-02-11",
+          "venueName": "1st Bank Center",
+          "city": "Broomfield",
+          "country": "United States",
+          "venueCapacity": 6500
+        },
+        {
+          "date": "2023-02-10",
+          "venueName": "1st Bank Center",
+          "city": "Broomfield",
+          "country": "United States",
+          "venueCapacity": 6500
+        },
+        {
+          "date": "2023-02-09",
+          "venueName": "Mission Ballroom",
+          "city": "Denver",
+          "country": "United States",
+          "venueCapacity": 3950
+        },
+        {
+          "date": "2023-01-28",
+          "venueName": "Minneapolis Armory",
+          "city": "Minneapolis",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-01-27",
+          "venueName": "Minneapolis Armory",
+          "city": "Minneapolis",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-01-01",
+          "venueName": "Buffalo RiverWorks",
+          "city": "Buffalo",
+          "country": "United States",
+          "venueCapacity": 6000
+        },
+        {
+          "date": "2022-12-31",
+          "venueName": "Buffalo RiverWorks",
+          "city": "Buffalo",
+          "country": "United States",
+          "venueCapacity": 6000
+        },
+        {
+          "date": "2022-12-30",
+          "venueName": "Stade Olympique",
+          "city": "Montreal",
+          "country": "Canada",
+          "venueCapacity": 56040
+        },
+        {
+          "date": "2022-12-29",
+          "venueName": "Dallas Market Hall",
+          "city": "Dallas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-11-19",
+          "venueName": "Downtown Events Center",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 7000
+        },
+        {
+          "date": "2022-11-18",
+          "venueName": "Downtown Events Center",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 7000
+        },
+        {
+          "date": "2022-10-07",
+          "venueName": "Phoenix Raceway",
+          "city": "Avondale",
+          "country": "United States",
+          "venueCapacity": 42000
+        },
+        {
+          "date": "2022-09-25",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2022-09-23",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2022-09-16",
+          "venueName": "Kingston Downs",
+          "city": "Rome",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-08-21",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2022-08-19",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2022-08-12",
+          "venueName": "Nova SD",
+          "city": "San Diego",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-08-07",
+          "venueName": "Pimlico Race Course",
+          "city": "Baltimore",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-08-06",
+          "venueName": "Parc Jean-Drapeau",
+          "city": "Montreal",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-08-05",
+          "venueName": "The Brooklyn Mirage",
+          "city": "Brooklyn",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-08-04",
+          "venueName": "The Brooklyn Mirage",
+          "city": "Brooklyn",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-07-16",
+          "venueName": "Empower Field at Mile High",
+          "city": "Denver",
+          "country": "United States",
+          "venueCapacity": 76125
+        },
+        {
+          "date": "2022-07-08",
+          "venueName": "Holland Park",
+          "city": "Surrey",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-06-26",
+          "venueName": "Stadium Stage",
+          "city": "Ottawa",
+          "country": "Canada",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2022-06-11",
+          "venueName": "Banc of California Stadium",
+          "city": "Los Angeles",
+          "country": "United States",
+          "venueCapacity": 22000
+        },
+        {
+          "date": "2022-06-10",
+          "venueName": "Exchange",
+          "city": "Los Angeles",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-05-22",
+          "venueName": "Las Vegas Motor Speedway",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 80000
+        },
+        {
+          "date": "2022-05-21",
+          "venueName": "Las Vegas Motor Speedway",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 80000
+        },
+        {
+          "date": "2022-05-07",
+          "venueName": "Orlando Amphitheater",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-05-06",
+          "venueName": "Orlando Amphitheater",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-05-01",
+          "venueName": "Paradisus",
+          "city": "Cancún",
+          "country": "Mexico",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-04-30",
+          "venueName": "Paradisus",
+          "city": "Cancún",
+          "country": "Mexico",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-04-29",
+          "venueName": "Paradisus",
+          "city": "Cancún",
+          "country": "Mexico",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-04-23",
+          "venueName": "Panther Island Pavilion",
+          "city": "Fort Worth",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-03-26",
+          "venueName": "Big Night Live",
+          "city": "Boston",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2022-03-19",
+          "venueName": "1st Bank Center",
+          "city": "Broomfield",
+          "country": "United States",
+          "venueCapacity": 6500
+        },
+        {
+          "date": "2022-03-18",
+          "venueName": "1st Bank Center",
+          "city": "Broomfield",
+          "country": "United States",
+          "venueCapacity": 6500
+        },
+        {
+          "date": "2022-03-13",
+          "venueName": "Cable Dahmer Arena",
+          "city": "Independence",
+          "country": "United States",
+          "venueCapacity": 5800
+        },
+        {
+          "date": "2022-03-12",
+          "venueName": "The Factory",
+          "city": "Chesterfield",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2021-12-31",
+          "venueName": "Rawhide Western Town and Event Center",
+          "city": "Chandler",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2021-12-30",
+          "venueName": "Pennsylvania Convention Center",
+          "city": "Philadelphia",
+          "country": "United States",
+          "venueCapacity": 5040
+        },
+        {
+          "date": "2021-11-13",
+          "venueName": "Tinker Field",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": 5014
+        },
+        {
+          "date": "2021-10-30",
+          "venueName": "Raceway Park",
+          "city": "Baytown",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2021-10-23",
+          "venueName": "Las Vegas Motor Speedway",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 80000
+        },
+        {
+          "date": "2021-10-22",
+          "venueName": "Las Vegas Motor Speedway",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 80000
+        },
+        {
+          "date": "2021-10-02",
+          "venueName": "Equinox Stage",
+          "city": "Chicago",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2021-09-26",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2021-09-26",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2021-09-24",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2021-08-20",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2021-07-24",
+          "venueName": "Empower Field at Mile High",
+          "city": "Denver",
+          "country": "United States",
+          "venueCapacity": 76125
+        },
+        {
+          "date": "2021-07-17",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2021-07-16",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2021-06-19",
+          "venueName": "Rawhide Western Town and Event Center",
+          "city": "Chandler",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2021-06-18",
+          "venueName": "Rawhide Western Town and Event Center",
+          "city": "Chandler",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2021-06-11",
+          "venueName": "Orlando Amphitheater",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2020-03-07",
+          "venueName": "1st Bank Center",
+          "city": "Broomfield",
+          "country": "United States",
+          "venueCapacity": 6500
+        },
+        {
+          "date": "2020-03-06",
+          "venueName": "1st Bank Center",
+          "city": "Broomfield",
+          "country": "United States",
+          "venueCapacity": 6500
+        },
+        {
+          "date": "2020-03-01",
+          "venueName": "The Pavilion at Pan Am",
+          "city": "Indianapolis",
+          "country": "United States",
+          "venueCapacity": 3000
+        },
+        {
+          "date": "2020-02-29",
+          "venueName": "The Pavilion at Pan Am",
+          "city": "Indianapolis",
+          "country": "United States",
+          "venueCapacity": 3000
+        },
+        {
+          "date": "2020-02-22",
+          "venueName": "Coca-Cola Coliseum",
+          "city": "Toronto",
+          "country": "Canada",
+          "venueCapacity": 9250
+        },
+        {
+          "date": "2020-02-19",
+          "venueName": "Indoors",
+          "city": "Pittsburgh",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2020-02-16",
+          "venueName": "Sunset Cove Amphitheater",
+          "city": "Boca Raton",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2020-02-16",
+          "venueName": "Sunset Cove Amphitheater",
+          "city": "Boca Raton",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2020-02-15",
+          "venueName": "Minneapolis Armory",
+          "city": "Minneapolis",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2020-02-14",
+          "venueName": "Minneapolis Armory",
+          "city": "Minneapolis",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2020-02-13",
+          "venueName": "Cable Dahmer Arena",
+          "city": "Independence",
+          "country": "United States",
+          "venueCapacity": 5800
+        },
+        {
+          "date": "2020-02-01",
+          "venueName": "Tacoma Dome",
+          "city": "Tacoma",
+          "country": "United States",
+          "venueCapacity": 21000
+        },
+        {
+          "date": "2020-01-31",
+          "venueName": "Tacoma Dome",
+          "city": "Tacoma",
+          "country": "United States",
+          "venueCapacity": 21000
+        },
+        {
+          "date": "2019-12-28",
+          "venueName": "Pennsylvania Convention Center",
+          "city": "Philadelphia",
+          "country": "United States",
+          "venueCapacity": 5040
+        },
+        {
+          "date": "2019-11-09",
+          "venueName": "Tinker Field",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": 5014
+        },
+        {
+          "date": "2019-09-29",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2019-09-29",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2019-09-27",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2019-08-23",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2019-08-10",
+          "venueName": "Parc Jean-Drapeau",
+          "city": "Montreal",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-08-03",
+          "venueName": "Auto Club Speedway",
+          "city": "Fontana",
+          "country": "United States",
+          "venueCapacity": 122000
+        },
+        {
+          "date": "2019-06-08",
+          "venueName": "Bingemans",
+          "city": "Kitchener",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-05-17",
+          "venueName": "Las Vegas Motor Speedway",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 80000
+        },
+        {
+          "date": "2019-05-11",
+          "venueName": "ZOZO Marine Stadium",
+          "city": "Chiba",
+          "country": "Japan",
+          "venueCapacity": 29635
+        },
+        {
+          "date": "2019-04-19",
+          "venueName": "Big Four Roadhouse",
+          "city": "Calgary",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-03-30",
+          "venueName": "Navy Pier",
+          "city": "Chicago",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-03-29",
+          "venueName": "Sportpaleis",
+          "city": "Merksem",
+          "country": "Belgium",
+          "venueCapacity": 18575
+        },
+        {
+          "date": "2019-03-23",
+          "venueName": "The Pavilion",
+          "city": "Irving",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-03-22",
+          "venueName": "Mardi Gras World",
+          "city": "New Orleans",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-03-18",
+          "venueName": "Belly Up",
+          "city": "Aspen",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-03-16",
+          "venueName": "1st Bank Center",
+          "city": "Broomfield",
+          "country": "United States",
+          "venueCapacity": 6500
+        },
+        {
+          "date": "2019-03-15",
+          "venueName": "1st Bank Center",
+          "city": "Broomfield",
+          "country": "United States",
+          "venueCapacity": 6500
+        },
+        {
+          "date": "2019-03-09",
+          "venueName": "Hammerstein Ballroom",
+          "city": "New York",
+          "country": "United States",
+          "venueCapacity": 2500
+        },
+        {
+          "date": "2019-03-07",
+          "venueName": "House of Blues",
+          "city": "Boston",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-02-26",
+          "venueName": "Indoors",
+          "city": "Pittsburgh",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-02-22",
+          "venueName": "Metropolitan Opera House",
+          "city": "Philadelphia",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2019-02-21",
+          "venueName": "Wellmont Theater",
+          "city": "Montclair",
+          "country": "United States",
+          "venueCapacity": 2500
+        },
+        {
+          "date": "2019-02-17",
+          "venueName": "Sunset Cove Amphitheater",
+          "city": "Boca Raton",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2019-02-16",
+          "venueName": "Sunset Cove Amphitheater",
+          "city": "Boca Raton",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2019-02-15",
+          "venueName": "Coca-Cola Roxy",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": 3600
+        },
+        {
+          "date": "2019-02-14",
+          "venueName": "Nashville Municipal Auditorium",
+          "city": "Nashville",
+          "country": "United States",
+          "venueCapacity": 9700
+        },
+        {
+          "date": "2019-02-09",
+          "venueName": "Minneapolis Armory",
+          "city": "Minneapolis",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-12-29",
+          "venueName": "Main Stage",
+          "city": "Dallas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-11-24",
+          "venueName": "City National Civic",
+          "city": "San Jose",
+          "country": "United States",
+          "venueCapacity": 3036
+        },
+        {
+          "date": "2018-10-28",
+          "venueName": "Raceway Park",
+          "city": "Baytown",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-10-26",
+          "venueName": "National Orange Show Events Center",
+          "city": "San Bernardino",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-10-20",
+          "venueName": "Red Rocks Amphitheatre",
+          "city": "Morrison",
+          "country": "United States",
+          "venueCapacity": 9525
+        },
+        {
+          "date": "2018-09-16",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2018-09-15",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2018-09-14",
+          "venueName": "Legend Valley Concert Venue and Campground",
+          "city": "Thornville",
+          "country": "United States",
+          "venueCapacity": 20000
+        },
+        {
+          "date": "2018-09-02",
+          "venueName": "Orlando Amphitheater",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-08-26",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2018-08-24",
+          "venueName": "The Gorge Amphitheatre",
+          "city": "George",
+          "country": "United States",
+          "venueCapacity": 27500
+        },
+        {
+          "date": "2018-08-12",
+          "venueName": "Pimlico Race Course",
+          "city": "Baltimore",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-07-22",
+          "venueName": "Hippodrome de Longchamp",
+          "city": "Paris",
+          "country": "France",
+          "venueCapacity": 50000
+        },
+        {
+          "date": "2018-07-20",
+          "venueName": "Castelul Bánffy de la Bonțida",
+          "city": "Comuna Bonţida",
+          "country": "Romania",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-07-14",
+          "venueName": "The Pavilion at Montage Mountain",
+          "city": "Scranton",
+          "country": "United States",
+          "venueCapacity": 16000
+        },
+        {
+          "date": "2018-07-08",
+          "venueName": "Olympic Stadium",
+          "city": "Seoul",
+          "country": "South Korea",
+          "venueCapacity": 62500
+        },
+        {
+          "date": "2018-05-18",
+          "venueName": "Las Vegas Motor Speedway",
+          "city": "Las Vegas",
+          "country": "United States",
+          "venueCapacity": 80000
+        },
+        {
+          "date": "2018-05-12",
+          "venueName": "Central Park",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-04-14",
+          "venueName": "Shanghai International Music Village",
+          "city": "Shanghai",
+          "country": "China",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-03-16",
+          "venueName": "South Side Ballroom",
+          "city": "Dallas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-03-10",
+          "venueName": "The Fillmore Philadelphia",
+          "city": "Philadelphia",
+          "country": "United States",
+          "venueCapacity": 1315
+        },
+        {
+          "date": "2018-03-09",
+          "venueName": "Echostage",
+          "city": "Washington",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-03-05",
+          "venueName": "The NorVa",
+          "city": "Norfolk",
+          "country": "United States",
+          "venueCapacity": 1450
+        },
+        {
+          "date": "2018-03-01",
+          "venueName": "House of Blues",
+          "city": "Boston",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-02-25",
+          "venueName": "Orpheum Theatre",
+          "city": "Madison",
+          "country": "United States",
+          "venueCapacity": 2000
+        },
+        {
+          "date": "2018-02-18",
+          "venueName": "Oklahoma City Farmers Public Market",
+          "city": "Oklahoma City",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-02-15",
+          "venueName": "Egyptian Room",
+          "city": "Indianapolis",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-02-14",
+          "venueName": "The Pageant",
+          "city": "St. Louis",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-02-13",
+          "venueName": "New Daisy Theatre",
+          "city": "Memphis",
+          "country": "United States",
+          "venueCapacity": 1083
+        },
+        {
+          "date": "2018-02-11",
+          "venueName": "House of Blues",
+          "city": "Lake Buena Vista",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2018-02-10",
+          "venueName": "Sunset Cove Amphitheater",
+          "city": "Boca Raton",
+          "country": "United States",
+          "venueCapacity": 20000
+        }
+      ],
+      "countriesToured": 4,
+      "lastTourDate": "2026-10-30",
+      "managementType": "unknown",
+      "contactName": null,
+      "contactEmail": null,
+      "contactSource": "none",
+      "websiteUrl": null,
+      "socialLinks": {
+        "instagram": "https://instagram.com/excisionofficial",
+        "twitter": "https://twitter.com/excision",
+        "tiktok": "https://tiktok.com/@excision",
+        "youtube": "https://youtube.com/channel/UCVvv7hEv2StiEdNarVoWelQ",
+        "facebook": "https://facebook.com/Excision"
+      },
+      "contactConfidence": "low",
+      "newsArticles": [],
+      "hasUpcomingEvents": false,
+      "ticketmasterEvents": [],
+      "ticketmasterEventCount": 0,
+      "hasJamBaseEvents": false,
+      "jambaseEvents": [],
+      "jambaseEventCount": 0,
+      "isCurrentlyTouring": false,
+      "fitReasoning": [
+        "Recent single (2026-11-06), already touring",
+        "64 shows in past 18 months across 4 countries",
+        "Returning after a 15-month gap with strong new original material — comeback signal is solid",
+        "Average venue size 15,459 cap",
+        "dubstep — a neutral-fit genre",
+        "Management contact not found — accessibility unverified"
+      ]
+    },
+    {
+      "rank": 19,
       "artist": "Drake",
       "firstSeen": "2026-08-03T16:12:48.297Z",
       "spotifyId": null,
@@ -18981,7 +23417,7 @@
       ]
     },
     {
-      "rank": 18,
+      "rank": 20,
       "artist": "The Rose",
       "firstSeen": "2026-09-07T12:17:55.493Z",
       "spotifyId": null,
@@ -20848,7 +25284,7 @@
       ]
     },
     {
-      "rank": 19,
+      "rank": 21,
       "artist": "OhSxnta",
       "firstSeen": "2026-08-03T16:12:48.297Z",
       "spotifyId": null,
@@ -21153,7 +25589,7 @@
       ]
     },
     {
-      "rank": 20,
+      "rank": 22,
       "artist": "Quavo",
       "firstSeen": "2026-09-28T13:32:38.416Z",
       "spotifyId": null,
@@ -21777,7 +26213,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 23,
       "artist": "Nurko",
       "firstSeen": "2026-07-20T00:30:12.297Z",
       "spotifyId": null,
@@ -22033,7 +26469,7 @@
       "releaseQualityScore": 0.3625
     },
     {
-      "rank": 22,
+      "rank": 24,
       "artist": "Quix",
       "firstSeen": "2026-08-24T07:14:38.371Z",
       "spotifyId": null,
@@ -22362,7 +26798,7 @@
       ]
     },
     {
-      "rank": 23,
+      "rank": 25,
       "artist": "SAINt JHN",
       "firstSeen": "2026-08-31T13:28:47.499Z",
       "spotifyId": null,
@@ -23131,7 +27567,7 @@
       ]
     },
     {
-      "rank": 24,
+      "rank": 26,
       "artist": "Jeff Satur",
       "firstSeen": "2026-11-02T15:24:23.135Z",
       "spotifyId": null,
@@ -23417,7 +27853,7 @@
       ]
     },
     {
-      "rank": 25,
+      "rank": 27,
       "artist": "Trippie Redd",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -24904,7 +29340,7 @@
       ]
     },
     {
-      "rank": 26,
+      "rank": 28,
       "artist": "Jeremy Passion",
       "firstSeen": "2026-07-20T04:40:27.910Z",
       "spotifyId": null,
@@ -25041,7 +29477,7 @@
       ]
     },
     {
-      "rank": 27,
+      "rank": 29,
       "artist": "Last Heroes",
       "firstSeen": "2026-08-03T16:12:48.297Z",
       "spotifyId": null,
@@ -25189,7 +29625,7 @@
       ]
     },
     {
-      "rank": 28,
+      "rank": 30,
       "artist": "Ilan Bluestone",
       "firstSeen": "2026-08-03T16:12:48.297Z",
       "spotifyId": null,
@@ -25785,7 +30221,7 @@
       ]
     },
     {
-      "rank": 29,
+      "rank": 31,
       "artist": "Yung Kai",
       "firstSeen": "2026-08-24T07:14:38.371Z",
       "spotifyId": null,
@@ -26258,7 +30694,7 @@
       ]
     },
     {
-      "rank": 30,
+      "rank": 32,
       "artist": "Just a Gent",
       "firstSeen": "2026-09-14T12:36:35.945Z",
       "spotifyId": null,
@@ -26496,7 +30932,7 @@
       ]
     },
     {
-      "rank": 31,
+      "rank": 33,
       "artist": "Holly Humberstone",
       "firstSeen": "2026-10-26T12:46:11.436Z",
       "spotifyId": null,
@@ -29147,7 +33583,7 @@
       ]
     },
     {
-      "rank": 32,
+      "rank": 34,
       "artist": "Kalan.Frfr",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -29333,7 +33769,7 @@
       ]
     },
     {
-      "rank": 33,
+      "rank": 35,
       "artist": "ATLiens",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -30238,7 +34674,7 @@
       ]
     },
     {
-      "rank": 34,
+      "rank": 36,
       "artist": "Ray Volpe",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -31002,7 +35438,7 @@
       ]
     },
     {
-      "rank": 35,
+      "rank": 37,
       "artist": "Au5",
       "firstSeen": "2026-07-27T16:00:04.774Z",
       "spotifyId": null,
@@ -31199,7 +35635,7 @@
       ]
     },
     {
-      "rank": 36,
+      "rank": 38,
       "artist": "Toosii",
       "firstSeen": "2026-08-17T07:11:00.002Z",
       "spotifyId": null,
@@ -31723,7 +36159,7 @@
       ]
     },
     {
-      "rank": 37,
+      "rank": 39,
       "artist": "Remi Wolf",
       "firstSeen": "2026-10-26T12:46:11.436Z",
       "spotifyId": null,
@@ -33961,7 +38397,495 @@
       ]
     },
     {
-      "rank": 38,
+      "rank": 40,
+      "artist": "Devon Again",
+      "firstSeen": "2026-11-30T18:57:23.372Z",
+      "spotifyId": null,
+      "deezerId": 137662042,
+      "mbid": "380bcc00-83b4-495e-aea6-73f2f4c22b0f",
+      "listeners": null,
+      "lastfmListeners": 243876,
+      "lastfmTags": [
+        "indie pop",
+        "alternative",
+        "indie",
+        "pop",
+        "my top songs"
+      ],
+      "lastfmBio": "Devon Again is a 23-year-old left-of-center pop artist living in Los Angeles by way of Denver, CO. Her talent first caught the attention of fans in 2020 after several viral moments on TikTok that showcased her arresting voice and affinity for playful, hooky melodies. She released her first two singles, 'Suburbia' and 'Burn Down,' at the end of 2021, both of which received overwhelming support from Spotify (NMF, Lorem, Pop Sauce, Fresh Finds) and Apple Music (Travis Mills Show, Alt Pop, Pop Chill). Read more on Last.fm",
+      "audiodbBio": null,
+      "discogsVerified": true,
+      "releaseDate": "2026-11-13",
+      "releaseName": "slug",
+      "genre": "alternative pop",
+      "genreTier": 1,
+      "imageUrl": "https://cdn-images.dzcdn.net/images/artist/8559150d38b12a238d13191e3b765ce1/1000x1000-000000-80-0-0.jpg",
+      "recentReleases": [
+        {
+          "name": "slug",
+          "imageUrl": "https://cdn-images.dzcdn.net/images/cover/db4185428f614dd5549209ac5d5d8d1a/1000x1000-000000-80-0-0.jpg",
+          "releaseDate": "2026-11-13",
+          "releaseType": "single"
+        },
+        {
+          "name": "slug",
+          "imageUrl": "https://cdn-images.dzcdn.net/images/cover/db4185428f614dd5549209ac5d5d8d1a/1000x1000-000000-80-0-0.jpg",
+          "releaseDate": "2026-11-13",
+          "releaseType": "single"
+        }
+      ],
+      "fullOriginalReleaseCount": 2,
+      "selfRemixReleaseCount": 0,
+      "otherRemixReleaseCount": 0,
+      "releaseQualityScore": 1,
+      "finalScore": 74,
+      "priority": "high",
+      "baseScore": 64,
+      "genreMultiplier": 1.15,
+      "scoring": {
+        "touring": 15,
+        "listeners": 10,
+        "accessibility": 8,
+        "likelihood": 25,
+        "growth": 6,
+        "ticketmasterBonus": 0,
+        "jambaseBonus": 0,
+        "baseScore": 64,
+        "genreMultiplier": 1.15,
+        "finalScore": 74,
+        "comebackGapMonths": 27.33245729303548
+      },
+      "tourCount": 1,
+      "avgVenueSize": 16902,
+      "topVenues": [
+        {
+          "name": "Amerant Bank Arena",
+          "capacity": 20737,
+          "city": "Sunrise",
+          "country": "United States"
+        },
+        {
+          "name": "Xfinity Mobile Arena",
+          "capacity": 20478,
+          "city": "Philadelphia",
+          "country": "United States"
+        },
+        {
+          "name": "State Farm Arena",
+          "capacity": 20233,
+          "city": "Atlanta",
+          "country": "United States"
+        }
+      ],
+      "tourHistory": [
+        {
+          "date": "2026-12-02",
+          "venueName": "Rogers Arena",
+          "city": "Vancouver",
+          "country": "Canada",
+          "venueCapacity": 19193
+        },
+        {
+          "date": "2026-12-01",
+          "venueName": "Rogers Arena",
+          "city": "Vancouver",
+          "country": "Canada",
+          "venueCapacity": 19193
+        },
+        {
+          "date": "2026-11-24",
+          "venueName": "Bridgestone Arena",
+          "city": "Nashville",
+          "country": "United States",
+          "venueCapacity": 18500
+        },
+        {
+          "date": "2026-11-23",
+          "venueName": "Bridgestone Arena",
+          "city": "Nashville",
+          "country": "United States",
+          "venueCapacity": 18500
+        },
+        {
+          "date": "2026-11-22",
+          "venueName": "American Legion Post 82",
+          "city": "Nashville",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-11-20",
+          "venueName": "Amerant Bank Arena",
+          "city": "Sunrise",
+          "country": "United States",
+          "venueCapacity": 20737
+        },
+        {
+          "date": "2026-11-19",
+          "venueName": "Amerant Bank Arena",
+          "city": "Sunrise",
+          "country": "United States",
+          "venueCapacity": 20737
+        },
+        {
+          "date": "2026-11-16",
+          "venueName": "Kia Center",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": 18846
+        },
+        {
+          "date": "2026-11-15",
+          "venueName": "Kia Center",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": 18846
+        },
+        {
+          "date": "2026-11-12",
+          "venueName": "State Farm Arena",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": 20233
+        },
+        {
+          "date": "2026-11-11",
+          "venueName": "State Farm Arena",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": 20233
+        },
+        {
+          "date": "2026-11-08",
+          "venueName": "Xfinity Mobile Arena",
+          "city": "Philadelphia",
+          "country": "United States",
+          "venueCapacity": 20478
+        },
+        {
+          "date": "2026-11-07",
+          "venueName": "Xfinity Mobile Arena",
+          "city": "Philadelphia",
+          "country": "United States",
+          "venueCapacity": 20478
+        },
+        {
+          "date": "2026-08-29",
+          "venueName": "Dandelion Stage",
+          "city": "Irvine",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-22",
+          "venueName": "Victoria Park",
+          "city": "London",
+          "country": "United Kingdom",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-21",
+          "venueName": "The Common Press Dalston",
+          "city": "London",
+          "country": "United Kingdom",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-20",
+          "venueName": "MOTH Club",
+          "city": "London",
+          "country": "United Kingdom",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-06-04",
+          "venueName": "Programme Skate & Sound",
+          "city": "Fullerton",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-05-07",
+          "venueName": "The Grounds of Alexandria",
+          "city": "Sydney",
+          "country": "Australia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-01-26",
+          "venueName": "Troubadour",
+          "city": "West Hollywood",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-01-22",
+          "venueName": "Northeastern University",
+          "city": "Boston",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-01-21",
+          "venueName": "Baby's All Right",
+          "city": "Brooklyn",
+          "country": "United States",
+          "venueCapacity": 330
+        }
+      ],
+      "fullTourHistory": [
+        {
+          "date": "2026-12-02",
+          "venueName": "Rogers Arena",
+          "city": "Vancouver",
+          "country": "Canada",
+          "venueCapacity": 19193
+        },
+        {
+          "date": "2026-12-01",
+          "venueName": "Rogers Arena",
+          "city": "Vancouver",
+          "country": "Canada",
+          "venueCapacity": 19193
+        },
+        {
+          "date": "2026-11-24",
+          "venueName": "Bridgestone Arena",
+          "city": "Nashville",
+          "country": "United States",
+          "venueCapacity": 18500
+        },
+        {
+          "date": "2026-11-23",
+          "venueName": "Bridgestone Arena",
+          "city": "Nashville",
+          "country": "United States",
+          "venueCapacity": 18500
+        },
+        {
+          "date": "2026-11-22",
+          "venueName": "American Legion Post 82",
+          "city": "Nashville",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-11-20",
+          "venueName": "Amerant Bank Arena",
+          "city": "Sunrise",
+          "country": "United States",
+          "venueCapacity": 20737
+        },
+        {
+          "date": "2026-11-19",
+          "venueName": "Amerant Bank Arena",
+          "city": "Sunrise",
+          "country": "United States",
+          "venueCapacity": 20737
+        },
+        {
+          "date": "2026-11-16",
+          "venueName": "Kia Center",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": 18846
+        },
+        {
+          "date": "2026-11-15",
+          "venueName": "Kia Center",
+          "city": "Orlando",
+          "country": "United States",
+          "venueCapacity": 18846
+        },
+        {
+          "date": "2026-11-12",
+          "venueName": "State Farm Arena",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": 20233
+        },
+        {
+          "date": "2026-11-11",
+          "venueName": "State Farm Arena",
+          "city": "Atlanta",
+          "country": "United States",
+          "venueCapacity": 20233
+        },
+        {
+          "date": "2026-11-08",
+          "venueName": "Xfinity Mobile Arena",
+          "city": "Philadelphia",
+          "country": "United States",
+          "venueCapacity": 20478
+        },
+        {
+          "date": "2026-11-07",
+          "venueName": "Xfinity Mobile Arena",
+          "city": "Philadelphia",
+          "country": "United States",
+          "venueCapacity": 20478
+        },
+        {
+          "date": "2026-08-29",
+          "venueName": "Dandelion Stage",
+          "city": "Irvine",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-22",
+          "venueName": "Victoria Park",
+          "city": "London",
+          "country": "United Kingdom",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-21",
+          "venueName": "The Common Press Dalston",
+          "city": "London",
+          "country": "United Kingdom",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-08-20",
+          "venueName": "MOTH Club",
+          "city": "London",
+          "country": "United Kingdom",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-06-04",
+          "venueName": "Programme Skate & Sound",
+          "city": "Fullerton",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-05-07",
+          "venueName": "The Grounds of Alexandria",
+          "city": "Sydney",
+          "country": "Australia",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-01-26",
+          "venueName": "Troubadour",
+          "city": "West Hollywood",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-01-22",
+          "venueName": "Northeastern University",
+          "city": "Boston",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2026-01-21",
+          "venueName": "Baby's All Right",
+          "city": "Brooklyn",
+          "country": "United States",
+          "venueCapacity": 330
+        },
+        {
+          "date": "2023-10-12",
+          "venueName": "Big Night Live",
+          "city": "Boston",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-10-10",
+          "venueName": "Velvet Underground",
+          "city": "Toronto",
+          "country": "Canada",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-10-01",
+          "venueName": "Chop Suey",
+          "city": "Seattle",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-09-29",
+          "venueName": "Aladdin Theater",
+          "city": "Portland",
+          "country": "United States",
+          "venueCapacity": 620
+        },
+        {
+          "date": "2023-09-27",
+          "venueName": "Bimbo's 365 Club",
+          "city": "San Francisco",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-09-26",
+          "venueName": "The Regent Theater",
+          "city": "Los Angeles",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-09-23",
+          "venueName": "Club Dada",
+          "city": "Dallas",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-09-22",
+          "venueName": "The Parish",
+          "city": "Austin",
+          "country": "United States",
+          "venueCapacity": null
+        },
+        {
+          "date": "2023-07-20",
+          "venueName": "Fortune Sound Club",
+          "city": "Vancouver",
+          "country": "Canada",
+          "venueCapacity": null
+        }
+      ],
+      "countriesToured": 4,
+      "lastTourDate": "2026-12-02",
+      "managementType": "major-label",
+      "contactName": null,
+      "contactEmail": null,
+      "contactSource": "wikipedia",
+      "websiteUrl": "https://devonagain.bigcartel.com",
+      "socialLinks": {
+        "instagram": null,
+        "twitter": null,
+        "tiktok": null,
+        "youtube": null,
+        "facebook": null
+      },
+      "contactConfidence": "medium",
+      "newsArticles": [],
+      "hasUpcomingEvents": false,
+      "ticketmasterEvents": [],
+      "ticketmasterEventCount": 0,
+      "hasJamBaseEvents": false,
+      "jambaseEvents": [],
+      "jambaseEventCount": 0,
+      "isCurrentlyTouring": false,
+      "fitReasoning": [
+        "Recent single (2026-11-13), already touring",
+        "22 shows in past 18 months across 4 countries",
+        "Returning after a 27-month gap with strong new original material — comeback signal is solid",
+        "Average venue size 16,902 cap",
+        "alternative pop — a preferred genre",
+        "Major label (Interscope) — likely represented, harder to reach"
+      ]
+    },
+    {
+      "rank": 41,
       "artist": "Fresh IE",
       "firstSeen": "2026-08-10T10:53:35.277Z",
       "spotifyId": null,
@@ -34043,7 +38967,7 @@
       ]
     },
     {
-      "rank": 39,
+      "rank": 42,
       "artist": "Bryant Barnes",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -34408,7 +39332,7 @@
       ]
     },
     {
-      "rank": 40,
+      "rank": 43,
       "artist": "Che Ecru",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -34486,7 +39410,7 @@
       ]
     },
     {
-      "rank": 41,
+      "rank": 44,
       "artist": "Ms Nina",
       "firstSeen": "2026-08-17T07:11:00.002Z",
       "spotifyId": null,
@@ -34893,7 +39817,7 @@
       ]
     },
     {
-      "rank": 42,
+      "rank": 45,
       "artist": "Ty Dolla $ign",
       "firstSeen": "2026-09-14T12:36:35.945Z",
       "spotifyId": null,
@@ -37229,7 +42153,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 46,
       "artist": "Lucky Daye",
       "firstSeen": "2026-08-10T10:53:35.277Z",
       "spotifyId": null,
@@ -39410,7 +44334,7 @@
       ]
     },
     {
-      "rank": 44,
+      "rank": 47,
       "artist": "Ana Criado",
       "firstSeen": "2026-07-20T04:48:55.248Z",
       "spotifyId": null,
@@ -39494,7 +44418,7 @@
       ]
     },
     {
-      "rank": 45,
+      "rank": 48,
       "artist": "Susana",
       "firstSeen": "2026-07-20T04:48:55.248Z",
       "spotifyId": null,
@@ -39578,7 +44502,7 @@
       ]
     },
     {
-      "rank": 46,
+      "rank": 49,
       "artist": "Six Sex",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -41148,7 +46072,7 @@
       ]
     },
     {
-      "rank": 47,
+      "rank": 50,
       "artist": "DnD Music",
       "firstSeen": "2026-07-20T04:52:42.558Z",
       "spotifyId": null,
@@ -41225,7 +46149,7 @@
       ]
     },
     {
-      "rank": 48,
+      "rank": 51,
       "artist": "Ailow",
       "firstSeen": "2026-07-20T04:52:42.558Z",
       "spotifyId": null,
@@ -41311,7 +46235,7 @@
       ]
     },
     {
-      "rank": 49,
+      "rank": 52,
       "artist": "Strobez",
       "firstSeen": "2026-07-20T04:52:42.558Z",
       "spotifyId": null,
@@ -41395,7 +46319,7 @@
       ]
     },
     {
-      "rank": 50,
+      "rank": 53,
       "artist": "PARIS The Prince",
       "firstSeen": "2026-08-17T07:11:00.002Z",
       "spotifyId": null,
@@ -41483,7 +46407,7 @@
       ]
     },
     {
-      "rank": 51,
+      "rank": 54,
       "artist": "Griff.",
       "firstSeen": "2026-08-24T07:14:38.371Z",
       "spotifyId": null,
@@ -41565,7 +46489,7 @@
       ]
     },
     {
-      "rank": 52,
+      "rank": 55,
       "artist": "Hippocampus",
       "firstSeen": "2026-09-07T12:17:55.493Z",
       "spotifyId": null,
@@ -41659,7 +46583,7 @@
       ]
     },
     {
-      "rank": 53,
+      "rank": 56,
       "artist": "Meego",
       "firstSeen": "2026-09-28T13:32:38.416Z",
       "spotifyId": null,
@@ -41745,7 +46669,7 @@
       ]
     },
     {
-      "rank": 54,
+      "rank": 57,
       "artist": "Mozzy",
       "firstSeen": "2026-09-28T13:32:38.416Z",
       "spotifyId": null,
@@ -41924,7 +46848,7 @@
       ]
     },
     {
-      "rank": 55,
+      "rank": 58,
       "artist": "Tristan K",
       "firstSeen": "2026-11-16T15:31:17.652Z",
       "spotifyId": null,
@@ -42006,7 +46930,93 @@
       ]
     },
     {
-      "rank": 56,
+      "rank": 59,
+      "artist": "can’t be blue (캔트비블루)",
+      "firstSeen": "2026-11-30T18:57:23.372Z",
+      "spotifyId": null,
+      "deezerId": 278999211,
+      "mbid": null,
+      "listeners": null,
+      "lastfmListeners": 6021,
+      "lastfmTags": [
+        "korean",
+        "indie",
+        "k-indie"
+      ],
+      "lastfmBio": "can't be blue (캔트비블루) is a South Korean band that delivers unique and trendy music, rooted in R&B sounds. They create fresh and innovative music that's rarely seen in the band scene, combining a husky vocal tone with the distinctive sound of keyboards. Their wide-ranging musical spectrum spans from R&B pop to ballads, all infused with their own unique color. Read more on Last.fm",
+      "audiodbBio": null,
+      "discogsVerified": false,
+      "releaseDate": "2026-10-17",
+      "releaseName": "bluende",
+      "genre": null,
+      "genreTier": 2,
+      "imageUrl": "https://cdn-images.dzcdn.net/images/artist/7db5450a1c9e8aab04bb806ec27527ea/1000x1000-000000-80-0-0.jpg",
+      "recentReleases": [
+        {
+          "name": "bluende",
+          "imageUrl": "https://cdn-images.dzcdn.net/images/cover/abb1edd936c894fe9eca57deb6bcb922/1000x1000-000000-80-0-0.jpg",
+          "releaseDate": "2026-10-17",
+          "releaseType": "ep"
+        }
+      ],
+      "fullOriginalReleaseCount": 1,
+      "selfRemixReleaseCount": 0,
+      "otherRemixReleaseCount": 0,
+      "releaseQualityScore": 1,
+      "finalScore": 69,
+      "priority": "qualified",
+      "baseScore": 69,
+      "genreMultiplier": 1,
+      "scoring": {
+        "touring": 13,
+        "listeners": 15,
+        "accessibility": 14,
+        "likelihood": 25,
+        "growth": 2,
+        "ticketmasterBonus": 0,
+        "jambaseBonus": 0,
+        "baseScore": 69,
+        "genreMultiplier": 1,
+        "finalScore": 69,
+        "comebackGapMonths": null
+      },
+      "tourCount": 0,
+      "avgVenueSize": 0,
+      "topVenues": [],
+      "tourHistory": [],
+      "fullTourHistory": [],
+      "countriesToured": 0,
+      "lastTourDate": null,
+      "managementType": "unknown",
+      "contactName": null,
+      "contactEmail": null,
+      "contactSource": "none",
+      "websiteUrl": null,
+      "socialLinks": {
+        "instagram": null,
+        "twitter": null,
+        "tiktok": null,
+        "youtube": null,
+        "facebook": null
+      },
+      "contactConfidence": "low",
+      "newsArticles": [],
+      "hasUpcomingEvents": false,
+      "ticketmasterEvents": [],
+      "ticketmasterEventCount": 0,
+      "hasJamBaseEvents": false,
+      "jambaseEvents": [],
+      "jambaseEventCount": 0,
+      "isCurrentlyTouring": false,
+      "fitReasoning": [
+        "Recent ep (2026-10-17) with no announced tour",
+        "No tour history in the last 18 months",
+        "Venue size unknown (no capacity data)",
+        "Management contact not found — accessibility unverified"
+      ]
+    },
+    {
+      "rank": 60,
       "artist": "Audien",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -43349,7 +48359,7 @@
       ]
     },
     {
-      "rank": 57,
+      "rank": 61,
       "artist": "Kompany",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -43827,7 +48837,7 @@
       ]
     },
     {
-      "rank": 58,
+      "rank": 62,
       "artist": "Sabai",
       "firstSeen": "2026-07-27T16:00:04.774Z",
       "spotifyId": null,
@@ -44125,7 +49135,7 @@
       ]
     },
     {
-      "rank": 59,
+      "rank": 63,
       "artist": "GorillaT",
       "firstSeen": "2026-08-24T07:14:38.371Z",
       "spotifyId": null,
@@ -44428,7 +49438,7 @@
       ]
     },
     {
-      "rank": 60,
+      "rank": 64,
       "artist": "Jensen McRae",
       "firstSeen": "2026-09-14T12:36:35.945Z",
       "spotifyId": null,
@@ -45958,7 +50968,7 @@
       ]
     },
     {
-      "rank": 61,
+      "rank": 65,
       "artist": "Nettspend",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -47288,7 +52298,7 @@
       ]
     },
     {
-      "rank": 62,
+      "rank": 66,
       "artist": "Declan McKenna",
       "firstSeen": "2026-08-31T13:28:47.499Z",
       "spotifyId": null,
@@ -49772,7 +54782,7 @@
       ]
     },
     {
-      "rank": 63,
+      "rank": 67,
       "artist": "Tritonal",
       "firstSeen": "2026-10-05T14:19:24.690Z",
       "spotifyId": null,
@@ -50493,7 +55503,7 @@
       ]
     },
     {
-      "rank": 64,
+      "rank": 68,
       "artist": "KayCyy",
       "firstSeen": "2026-11-23T17:52:38.751Z",
       "spotifyId": null,
@@ -50744,7 +55754,7 @@
       ]
     },
     {
-      "rank": 65,
+      "rank": 69,
       "artist": "GlokkNine",
       "firstSeen": "2026-07-20T04:48:55.248Z",
       "spotifyId": null,
@@ -50821,7 +55831,7 @@
       ]
     },
     {
-      "rank": 66,
+      "rank": 70,
       "artist": "GRiFF!",
       "firstSeen": "2026-07-20T04:48:55.248Z",
       "spotifyId": null,
@@ -50899,7 +55909,7 @@
       ]
     },
     {
-      "rank": 67,
+      "rank": 71,
       "artist": "Yung Bleu",
       "firstSeen": "2026-07-20T04:48:55.248Z",
       "spotifyId": null,
@@ -50983,7 +55993,7 @@
       ]
     },
     {
-      "rank": 68,
+      "rank": 72,
       "artist": "Foushee",
       "firstSeen": "2026-08-03T16:12:48.297Z",
       "spotifyId": null,
@@ -51065,7 +56075,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 73,
       "artist": "SiR",
       "firstSeen": "2026-09-28T13:32:38.416Z",
       "spotifyId": null,
@@ -51153,7 +56163,7 @@
       ]
     },
     {
-      "rank": 70,
+      "rank": 74,
       "artist": "Illenium",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -54076,7 +59086,7 @@
       ]
     },
     {
-      "rank": 71,
+      "rank": 75,
       "artist": "Bino Rideaux",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -54209,7 +59219,7 @@
       ]
     },
     {
-      "rank": 72,
+      "rank": 76,
       "artist": "1oneam",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -54510,7 +59520,7 @@
       ]
     },
     {
-      "rank": 73,
+      "rank": 77,
       "artist": "Jeff Bernat",
       "firstSeen": "2026-07-20T23:01:55.301Z",
       "spotifyId": null,
@@ -54662,7 +59672,7 @@
       ]
     },
     {
-      "rank": 74,
+      "rank": 78,
       "artist": "Monxx",
       "firstSeen": "2026-08-17T07:11:00.002Z",
       "spotifyId": null,
@@ -54835,7 +59845,7 @@
       ]
     },
     {
-      "rank": 75,
+      "rank": 79,
       "artist": "KIM WOOJIN",
       "firstSeen": "2026-10-05T14:19:24.690Z",
       "spotifyId": null,
@@ -55372,7 +60382,7 @@
       ]
     },
     {
-      "rank": 76,
+      "rank": 80,
       "artist": "Bass Santana",
       "firstSeen": "2026-10-12T15:03:29.898Z",
       "spotifyId": null,
@@ -55489,7 +60499,7 @@
       ]
     },
     {
-      "rank": 77,
+      "rank": 81,
       "artist": "Said The Sky",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -56644,7 +61654,7 @@
       ]
     },
     {
-      "rank": 78,
+      "rank": 82,
       "artist": "Nghtmre",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -58556,7 +63566,7 @@
       ]
     },
     {
-      "rank": 79,
+      "rank": 83,
       "artist": "Fousheé",
       "firstSeen": "2026-08-03T16:12:48.297Z",
       "spotifyId": null,
@@ -59066,7 +64076,7 @@
       ]
     },
     {
-      "rank": 80,
+      "rank": 84,
       "artist": "Griff",
       "firstSeen": "2026-08-31T13:28:47.499Z",
       "spotifyId": null,
@@ -60687,7 +65697,7 @@
       ]
     },
     {
-      "rank": 81,
+      "rank": 85,
       "artist": "Subtronics",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -63443,7 +68453,7 @@
       ]
     },
     {
-      "rank": 82,
+      "rank": 86,
       "artist": "Odeal",
       "firstSeen": "2026-07-20T03:22:54.195Z",
       "spotifyId": null,
@@ -63933,7 +68943,7 @@
       ]
     },
     {
-      "rank": 83,
+      "rank": 87,
       "artist": "Isoxo",
       "firstSeen": "2026-08-10T10:53:35.277Z",
       "spotifyId": null,
@@ -64835,7 +69845,7 @@
       ]
     },
     {
-      "rank": 84,
+      "rank": 88,
       "artist": "Tynan",
       "firstSeen": "2026-08-17T07:11:00.002Z",
       "spotifyId": null,
@@ -65126,7 +70136,7 @@
       ]
     },
     {
-      "rank": 85,
+      "rank": 89,
       "artist": "Destroy Lonely",
       "firstSeen": "2026-09-07T12:17:55.493Z",
       "spotifyId": null,
@@ -67482,7 +72492,7 @@
       ]
     },
     {
-      "rank": 86,
+      "rank": 90,
       "artist": "Fridayy",
       "firstSeen": "2026-09-21T12:34:09.065Z",
       "spotifyId": null,
@@ -67983,7 +72993,7 @@
       ]
     },
     {
-      "rank": 87,
+      "rank": 91,
       "artist": "Ken Carson",
       "firstSeen": "2026-09-21T12:34:09.065Z",
       "spotifyId": null,

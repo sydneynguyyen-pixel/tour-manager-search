@@ -422,5 +422,13 @@
     "candidatesScored": 0,
     "newLeadsAdded": [],
     "totalLeadsNow": 91
+  },
+  {
+    "timestamp": "2026-12-15T01:12:28.785Z",
+    "candidatesProcessed": 8,
+    "candidatesWithRelease": 4,
+    "candidatesScored": 0,
+    "newLeadsAdded": [],
+    "totalLeadsNow": 91
   }
 ]

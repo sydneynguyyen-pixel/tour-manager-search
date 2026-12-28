@@ -29,7 +29,7 @@
     "Jordan Ward"
   ],
   "seedBatchSize": 8,
-  "lastBatchIndex": 16,
+  "lastBatchIndex": 24,
   "genrePreferenceTiers": {
     "tier1": {
       "multiplier": 1.15,
